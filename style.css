@@ -447,7 +447,7 @@ a {
   letter-spacing: 0.01em;
 }
 
-/* Hero — 3 covers fan */
+/* Hero — 4 covers fan */
 .hero-art {
   position: relative;
   display: flex;
@@ -496,7 +496,7 @@ a {
   left: 27%;
   top: 1%;
   width: 46%;
-  z-index: 3;
+  z-index: 4;
   transform: rotate(-1.5deg);
 }
 
@@ -504,7 +504,7 @@ a {
   left: 0;
   top: 10%;
   width: 42%;
-  z-index: 2;
+  z-index: 3;
   transform: rotate(-8deg);
   transform-origin: 100% 100%;
 }
@@ -513,8 +513,17 @@ a {
   right: 0;
   top: 12%;
   width: 42%;
-  z-index: 1;
+  z-index: 2;
   transform: rotate(7deg);
+  transform-origin: 0 100%;
+}
+
+.fan-4 {
+  left: -3%;
+  top: 20%;
+  width: 40%;
+  z-index: 1;
+  transform: rotate(-15deg);
   transform-origin: 0 100%;
 }
 
@@ -528,6 +537,10 @@ a {
 
 .book-fan:hover .fan-3 {
   transform: rotate(9deg) translate(8px, -3px);
+}
+
+.book-fan:hover .fan-4 {
+  transform: rotate(-17deg) translate(-8px, -3px);
 }
 
 .fan-badge {
