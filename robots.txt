@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://haja-research.github.io/sitemap.xml
