@@ -419,7 +419,7 @@ a {
 .hero-stats {
   display: flex;
   flex-wrap: wrap;
-  gap: clamp(22px, 4vw, 48px);
+  gap: clamp(16px, 2.2vw, 30px);
   margin: clamp(30px, 4.5vw, 44px) 0 0;
   padding: 22px 0 0;
   border-top: 1px solid rgba(245, 241, 230, 0.16);
@@ -447,7 +447,7 @@ a {
   letter-spacing: 0.01em;
 }
 
-/* Hero — 4 covers fan */
+/* Hero — 7 covers fan */
 .hero-art {
   position: relative;
   display: flex;
@@ -493,54 +493,93 @@ a {
 }
 
 .fan-1 {
-  left: 27%;
-  top: 1%;
-  width: 46%;
-  z-index: 4;
-  transform: rotate(-1.5deg);
+  left: 31%;
+  top: 0;
+  width: 38%;
+  z-index: 7;
+  transform: rotate(-1.2deg);
 }
 
 .fan-2 {
-  left: 0;
-  top: 10%;
-  width: 42%;
-  z-index: 3;
-  transform: rotate(-8deg);
+  left: 11%;
+  top: 7%;
+  width: 34%;
+  z-index: 6;
+  transform: rotate(-6.5deg);
   transform-origin: 100% 100%;
 }
 
 .fan-3 {
-  right: 0;
-  top: 12%;
-  width: 42%;
-  z-index: 2;
-  transform: rotate(7deg);
+  right: 11%;
+  top: 9%;
+  width: 34%;
+  z-index: 6;
+  transform: rotate(6deg);
   transform-origin: 0 100%;
 }
 
 .fan-4 {
-  left: -3%;
-  top: 20%;
-  width: 40%;
-  z-index: 1;
-  transform: rotate(-15deg);
+  left: 0;
+  top: 16%;
+  width: 31%;
+  z-index: 5;
+  transform: rotate(-12deg);
+  transform-origin: 100% 100%;
+}
+
+.fan-5 {
+  right: 0;
+  top: 18%;
+  width: 31%;
+  z-index: 5;
+  transform: rotate(11deg);
+  transform-origin: 0 100%;
+}
+
+.fan-6 {
+  left: 1%;
+  top: 24%;
+  width: 27%;
+  z-index: 3;
+  transform: rotate(-17deg);
+  transform-origin: 100% 100%;
+}
+
+.fan-7 {
+  right: 1%;
+  top: 26%;
+  width: 27%;
+  z-index: 3;
+  transform: rotate(16deg);
   transform-origin: 0 100%;
 }
 
 .book-fan:hover .fan-1 {
-  transform: rotate(-1.5deg) translateY(-8px);
+  transform: rotate(-1.2deg) translateY(-8px);
 }
 
 .book-fan:hover .fan-2 {
-  transform: rotate(-10deg) translate(-8px, -3px);
+  transform: rotate(-8.5deg) translate(-8px, -3px);
 }
 
 .book-fan:hover .fan-3 {
-  transform: rotate(9deg) translate(8px, -3px);
+  transform: rotate(8deg) translate(8px, -3px);
 }
 
 .book-fan:hover .fan-4 {
-  transform: rotate(-17deg) translate(-8px, -3px);
+  transform: rotate(-14deg) translate(-9px, -3px);
+}
+
+.book-fan:hover .fan-5 {
+  transform: rotate(13deg) translate(9px, -3px);
+}
+
+.book-fan:hover .fan-6 {
+  transform: rotate(-19deg) translate(-9px, -3px);
+}
+
+.book-fan:hover .fan-7 {
+  transform: rotate(18deg) translate(9px, -3px);
 }
 
 .fan-badge {
