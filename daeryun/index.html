@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <title>대륜건축 | 건축사 · 법원감정인 — 하자진단·물리실사(TDD)·인허가·사업수지·건축설계</title>
+  <meta name="description" content="대륜건축 — 건축사 · 법원감정인, 건축·개발 실무 13년. 하자진단·분쟁 대비, 물리실사(TDD), 소규모 건축 인허가·용도변경·대수선, 분양형 사업수지·PF 자금 모델링, 건축설계 각론·도면 검토. 전자책 브랜드 ‘하자기준연구소’가 실무 기준집 12종을 발행합니다.">
+  <meta name="keywords" content="대륜건축, 건축사, 법원감정인, 하자진단, 하자분쟁, 물리실사, TDD, 소규모 건축 인허가, 용도변경, 대수선, 분양형 사업수지, PF 자금 모델, 건축설계 각론, 도면 검토, 하자기준연구소">
+  <meta name="author" content="대륜건축">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0F1E33">
+
+  <!-- 배포 주소가 정해지면 canonical · og:url · og:image · twitter:image 와
+       robots.txt · sitemap.xml · JSON-LD 의 아래 주소를 실제 주소로 바꿔 주세요. -->
+  <link rel="canonical" href="https://haja-research.github.io/daeryun/">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="대륜건축">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="대륜건축 | 건축사 · 법원감정인 — 법령과 현장 사이의 기준을, 문서와 설계로 남깁니다">
+  <meta property="og:description" content="하자진단·분쟁 대비, 물리실사(TDD), 소규모 건축 인허가, 분양형 사업수지·PF, 건축설계 각론. 건축·개발 실무 13년, 건축사 · 법원감정인. 전자책 브랜드 ‘하자기준연구소’ 운영.">
+  <meta property="og:url" content="https://haja-research.github.io/daeryun/">
+  <meta property="og:image" content="https://haja-research.github.io/daeryun/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="대륜건축 — 법령과 현장 사이의 기준을, 문서와 설계로 남깁니다">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="대륜건축 | 건축사 · 법원감정인">
+  <meta name="twitter:description" content="하자진단·분쟁 대비, 물리실사(TDD), 소규모 건축 인허가, 분양형 사업수지·PF, 건축설계 각론. 건축·개발 실무 13년.">
+  <meta name="twitter:image" content="https://haja-research.github.io/daeryun/assets/og-image.png">
+
+  <!-- 무료 웹폰트 (0원) — Pretendard(CDN) + Noto Serif KR(Google Fonts). 로드 실패 시 시스템 한글 폰트로 폴백 -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700;900&display=swap">
+
+  <link rel="stylesheet" href="assets/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://haja-research.github.io/daeryun/#organization",
+        "name": "대륜건축",
+        "alternateName": "대륜건축 (건축사 · 법원감정인)",
+        "description": "건축·개발 실무 13년, 건축사 · 법원감정인이 운영하는 건축 실무 브랜드. 하자진단·분쟁 대비, 물리실사(TDD), 소규모 건축 인허가, 분양형 사업수지·PF 자금 모델링, 건축설계 각론·도면 검토를 수행하고, 전자책 브랜드 ‘하자기준연구소’를 통해 실무 기준집 12종을 발행합니다.",
+        "url": "https://haja-research.github.io/daeryun/",
+        "image": "https://haja-research.github.io/daeryun/assets/og-image.png",
+        "logo": "https://haja-research.github.io/daeryun/assets/apple-touch-icon.png",
+        "email": "gna_leejk@naver.com",
+        "areaServed": "KR",
+        "knowsAbout": ["하자진단", "하자 분쟁 대비", "물리실사(TDD)", "소규모 건축 인허가", "용도변경", "대수선", "분양형 사업수지", "PF 자금 모델링", "건축설계 각론", "도면 검토"],
+        "sameAs": ["https://haja-research.github.io/", "https://litt.ly/haja_research", "https://kmong.com/@하자기준연구소"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://haja-research.github.io/daeryun/#website",
+        "url": "https://haja-research.github.io/daeryun/",
+        "name": "대륜건축",
+        "inLanguage": "ko-KR",
+        "publisher": { "@id": "https://haja-research.github.io/daeryun/#organization" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <!-- ============================================================ HEADER -->
+  <header class="site-header" id="top">
+    <div class="wrap header-in">
+      <a class="brand" href="#top" aria-label="대륜건축 홈">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="34" height="34"><rect width="64" height="64" rx="12" fill="#14263F"/><rect x="0" y="0" width="6" height="64" fill="#C8A45D"/><path d="M16 27 L34 14 L52 27" fill="none" stroke="#C8A45D" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/><rect x="19" y="30" width="4.5" height="18" fill="#F3F1EA"/><rect x="29.75" y="30" width="4.5" height="18" fill="#F3F1EA"/><rect x="40.5" y="30" width="4.5" height="18" fill="#F3F1EA"/><rect x="14" y="50" width="36" height="3.6" rx="1" fill="#C8A45D"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>대륜건축</strong>
+          <small>DAERYUN ARCHITECTURE</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="주요 메뉴">
+        <a href="#services">수행 분야</a>
+        <a href="#credentials">자격·협업</a>
+        <a href="#standards">실무 기준집</a>
+        <a href="#contact">문의</a>
+      </nav>
+
+      <a class="btn btn-gold btn-sm header-cta" href="#contact">프로젝트 문의</a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============================================================== HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-bar" aria-hidden="true"></div>
+
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <p class="kicker">DAERYUN ARCHITECTURE · PRACTICE &amp; STANDARD</p>
+          <h1 id="hero-title">대륜건축</h1>
+          <p class="hero-line">법령과 현장 사이의 기준을,<br class="br-mo"> 문서와 설계로 남깁니다.</p>
+          <p class="hero-role"><strong>건축사 · 법원감정인</strong><span class="sep" aria-hidden="true">|</span>건축·개발 실무 13년</p>
+          <p class="hero-sub">전자책 브랜드 <a href="https://haja-research.github.io/" target="_blank" rel="noopener">‘하자기준연구소’</a> 운영 — 실무의 기준을 문서와 템플릿으로 정리합니다.</p>
+
+          <ul class="badge-row" aria-label="자격 배지">
+            <li>건축사</li>
+            <li>건축기사</li>
+            <li>법원감정인 선정</li>
+          </ul>
+
+          <div class="hero-cta">
+            <a class="btn btn-gold btn-lg" href="#contact">프로젝트 문의 <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost-light btn-lg" href="#standards">실무 기준집 보기</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="실무 영역 요약">
+          <p class="panel-kicker">PRACTICE INDEX</p>
+          <ol class="panel-list">
+            <li><span class="num">01</span><div><strong>하자진단 · 분쟁 대비</strong><em>증거 기록 · 감정 기준 검토</em></div></li>
+            <li><span class="num">02</span><div><strong>물리실사 (TDD)</strong><em>구조 · 설비 · 외장 · CapEx</em></div></li>
+            <li><span class="num">03</span><div><strong>소규모 건축 인허가</strong><em>용도변경 · 대수선</em></div></li>
+            <li><span class="num">04</span><div><strong>분양형 사업수지 · PF</strong><em>월별 현금흐름 모델링</em></div></li>
+            <li><span class="num">05</span><div><strong>건축설계 각론 · 도면</strong><em>BIM · CAD 기준 검토</em></div></li>
+          </ol>
+          <div class="panel-foot">
+            <div><strong>13<small>년</small></strong><span>실무 경력</span></div>
+            <div><strong>5<small>대</small></strong><span>수행 분야</span></div>
+            <div><strong>12<small>종</small></strong><span>실무 기준집</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================================================= STATS -->
+    <section class="stats" aria-label="핵심 지표">
+      <div class="wrap stats-grid">
+        <div class="stat">
+          <p class="stat-num">13<small>년</small></p>
+          <p class="stat-title">건축·개발 실무 경력</p>
+          <p class="stat-sub">2013.01 ~ 현재</p>
+        </div>
+        <div class="stat">
+          <p class="stat-num">5<small>대</small></p>
+          <p class="stat-title">주요 수행 분야</p>
+          <p class="stat-sub">하자 · TDD · 인허가 · 수지 · 설계</p>
+        </div>
+        <div class="stat">
+          <p class="stat-num">3<small>건</small></p>
+          <p class="stat-title">자격·선정</p>
+          <p class="stat-sub">건축사 · 건축기사 · 법원감정인</p>
+        </div>
+        <div class="stat">
+          <p class="stat-num">12<small>종</small></p>
+          <p class="stat-title">발행 실무 기준집</p>
+          <p class="stat-sub">1~12호 라인업 · PDF + Excel</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================== SERVICES -->
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow">PRACTICE AREAS</p>
+          <h2 id="services-title">주요 수행 분야 <em>5대</em></h2>
+          <p class="sec-lead">법령과 현장 사이에서, 판단의 근거가 남는 산출물을 만듭니다. 다섯 분야 모두 “확인한 기준”과 “기록한 증거”를 문서로 남기는 방식으로 진행합니다.</p>
+        </header>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-top"><span class="service-num">01</span><span class="service-en">DEFECT DIAGNOSIS</span></div>
+            <h3>하자진단 · 분쟁 대비</h3>
+            <p class="service-desc">공동주택·상업시설의 하자 유형과 경과 관찰, 원인 추정, 보수비 산정을 법원감정 기준에 맞춰 정리합니다. 기록하고, 서면으로 요청하고, 공적 절차에 대응할 수 있게 만듭니다.</p>
+            <ul class="service-list">
+              <li>하자 유형 분류 · 경과 관찰 · 원인 추정</li>
+              <li>보수비 산정 및 증거 기록(사진·도면·일지)</li>
+              <li>법원감정 기준 검토 · 요청서·대응 논리 정리</li>
+            </ul>
+            <p class="service-out"><span>산출물</span> 하자목록표 · 증거대장 · 대응 요약보고서</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top"><span class="service-num">02</span><span class="service-en">PHYSICAL TDD</span></div>
+            <h3>물리실사 (TDD)</h3>
+            <p class="service-desc">건물 매입·임차 전에 구조·설비·외장 상태를 직접 확인해, 보이지 않는 위험을 보수비(CapEx)와 계약 조건이라는 숫자로 바꿉니다.</p>
+            <ul class="service-list">
+              <li>구조 · 설비 · 외장 · 방수 상태 점검</li>
+              <li>사진·측정 기반 증빙 기록</li>
+              <li>보수 우선순위와 CapEx 추정</li>
+            </ul>
+            <p class="service-out"><span>산출물</span> 실사 체크리스트 · 사진 증빙 · CapEx 추정표</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top"><span class="service-num">03</span><span class="service-en">PERMIT &amp; LEGALIZE</span></div>
+            <h3>소규모 건축 인허가 · 용도변경 · 대수선</h3>
+            <p class="service-desc">연면적·용도지역·시설군·대수선 기준으로 허가인지 신고인지부터 판정하고, 설계·심의·사용승인까지의 절차를 정리합니다.</p>
+            <ul class="service-list">
+              <li>허가·신고·대수선 여부 판정</li>
+              <li>용도변경 · 위반건축물 양성화 검토</li>
+              <li>심의 대응 및 절차 일정 관리</li>
+            </ul>
+            <p class="service-out"><span>산출물</span> 인허가 판정표 · 절차 일정표 · 검토 의견서</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top"><span class="service-num">04</span><span class="service-en">FEASIBILITY &amp; PF</span></div>
+            <h3>분양형 사업수지 · PF 자금 모델링</h3>
+            <p class="service-desc">토지비·공사비·분양수입과 브릿지론·본PF·상환 시점을 월별 현금흐름으로 연결해, 사업수지표가 통장까지 버티는지 검토합니다.</p>
+            <ul class="service-list">
+              <li>토지비·공사비·분양수입 구조화</li>
+              <li>브릿지론·본PF·상환 시점 월별 현금흐름</li>
+              <li>민감도 분석 및 사업성 검토</li>
+            </ul>
+            <p class="service-out"><span>산출물</span> 사업수지표 · 월별 현금흐름 모델 · 민감도 분석</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top"><span class="service-num">05</span><span class="service-en">DESIGN REVIEW</span></div>
+            <h3>건축설계 각론 · 도면 검토</h3>
+            <p class="service-desc">용도별 치수·주차·피난·편의시설 기준을 BIM·CAD 도면과 대조해, 설계 단계에서 놓치기 쉬운 기준 위반을 미리 걸러냅니다.</p>
+            <ul class="service-list">
+              <li>용도별 각론 기준 대조(주거·상업·교육·의료 등)</li>
+              <li>BIM · CAD 도면 기준 검토</li>
+              <li>법규·조례·심의 체크리스트</li>
+            </ul>
+            <p class="service-out"><span>산출물</span> 도면 검토서 · 기준 대조표 · 체크리스트</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================== CREDENTIALS -->
+    <section class="section credentials" id="credentials" aria-labelledby="credentials-title">
+      <div class="wrap">
+        <header class="sec-head sec-head-light">
+          <p class="eyebrow">CREDENTIALS &amp; PARTNER</p>
+          <h2 id="credentials-title">자격 · 선정 · <em>협업</em></h2>
+          <p class="sec-lead">건축사 · 건축기사 자격과 법원 감정인 선정, 그리고 현장 시공·심의 분야의 협업 파트너를 함께 소개합니다.</p>
+        </header>
+
+        <div class="cred-grid">
+          <div class="cred-list">
+            <article class="cred-card">
+              <p class="cred-type">자격</p>
+              <h3>건축사</h3>
+              <p class="cred-meta">국토교통부 · 2021.07</p>
+            </article>
+            <article class="cred-card">
+              <p class="cred-type">자격</p>
+              <h3>건축기사</h3>
+              <p class="cred-meta">국토교통부 · 2012.12</p>
+            </article>
+            <article class="cred-card">
+              <p class="cred-type">선정</p>
+              <h3>2026년도 공사비등 감정인 선정</h3>
+              <p class="cred-meta">청주지방법원 · 2026.01</p>
+            </article>
+            <article class="cred-card">
+              <p class="cred-type">학력</p>
+              <h3>건축학과</h3>
+              <p class="cred-meta">국립금오공과대학교</p>
+            </article>
+          </div>
+
+          <article class="partner-card" aria-labelledby="partner-name">
+            <p class="partner-kicker">COLLABORATION PARTNER · 건축시공기술사</p>
+            <h3 id="partner-name">차덕근 건축시공기술사</h3>
+            <p class="partner-org">한국건설기술㈜ · 대표이사</p>
+            <p class="partner-badge">2026 인천광역시장 표창</p>
+            <p class="partner-field">건설기술심의 · 시공평가 · 하자진단 · 건설분쟁 · CM</p>
+            <blockquote class="partner-quote">
+              “시공평가·심의 현장의 ‘증빙자료 정합성’ 기준을 하자 기록·기준 수치 체계와 함께 참고합니다.”
+            </blockquote>
+            <div class="partner-actions">
+              <a class="btn btn-gold btn-sm" href="https://blog.naver.com/calvincha/224526037836" target="_blank" rel="noopener">표창·제도개선 소식 보기 <span aria-hidden="true">↗</span></a>
+              <a class="btn btn-ghost-light btn-sm" href="https://blog.naver.com/calvincha" target="_blank" rel="noopener">기술사 채널 전체 보기</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================== STANDARDS -->
+    <section class="section standards" id="standards" aria-labelledby="standards-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow">STANDARDS ARCHIVE</p>
+          <h2 id="standards-title">실무 기준집 · <em>전자책 아카이브</em></h2>
+          <p class="sec-lead">전자책 브랜드 ‘하자기준연구소’가 발행한 실무 기준집 12종입니다. 1~8호는 공식 허브에서, 9~12호는 리틀리 스토어에서 바로 받아볼 수 있습니다.</p>
+        </header>
+
+        <div class="book-grid">
+
+          <article class="book-card">
+            <a class="book-thumb" href="https://haja-research.github.io/" target="_blank" rel="noopener" aria-label="1호 하자진단·분쟁 대비 실무 가이드 세트 — 공식 허브에서 보기">
+              <img src="assets/ebook-01.webp" alt="1호 표지 — 법원감정인 건축사 하자진단 분쟁대비 가이드+엑셀 세트" width="720" height="539" loading="lazy" decoding="async">
+            </a>
+            <div class="book-body">
+              <p class="book-kicker"><span class="book-no">01호</span><span class="book-cat">하자진단 · 분쟁 대비</span></p>
+              <h3>법원감정인 건축사 하자진단 분쟁대비 가이드+엑셀 세트</h3>
+              <p class="book-lead">하자보수 거절당하지 않으려면 사진은 ‘한 세트’. 기록 → 서면 요청 → 공적 절차까지 하자 대응의 순서를 정리한 세트입니다.</p>
+              <div class="book-foot">
+                <span class="chip chip-line">PDF 41p + Excel 5시트</span>
+                <a class="book-link" href="https://haja-research.github.io/" target="_blank" rel="noopener">허브에서 보기 <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <a class="book-thumb" href="https://haja-research.github.io/" target="_blank" rel="noopener" aria-label="2호 물리실사(TDD) 실무 가이드 세트 — 공식 허브에서 보기">
+              <img src="assets/ebook-02.webp" alt="2호 표지 — 건물 매입·임차 전 물리실사(TDD) 실무 가이드+엑셀" width="720" height="539" loading="lazy" decoding="async">
+            </a>
+            <div class="book-body">
+              <p class="book-kicker"><span class="book-no">02호</span><span class="book-cat">물리실사 · TDD</span></p>
+              <h3>건물 매입·임차 전 물리실사(TDD) 실무 가이드+엑셀</h3>
+              <p class="book-lead">잔금 치르기 전에 확인해야 할 것. ‘보이지 않는 위험’을 숫자와 계약 조건으로 바꿉니다.</p>
+              <div class="book-foot">
+                <span class="chip chip-line">PDF 44p + Excel 5시트</span>
+                <a class="book-link" href="https://haja-research.github.io/" target="_blank" rel="noopener">허브에서 보기 <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <a class="book-thumb" href="https://haja-research.github.io/" target="_blank" rel="noopener" aria-label="3호 개업 전 12개월 건축사 독립 수익화 가이드 — 공식 허브에서 보기">
+              <img src="assets/ebook-03.webp" alt="3호 표지 — 개업 전 12개월 건축사 독립 수익화 가이드" width="720" height="539" loading="lazy" decoding="async">
+            </a>
+            <div class="book-body">
+              <p class="book-kicker"><span class="book-no">03호</span><span class="book-cat">개업 · 독립 수익화</span></p>
+              <h3>개업 전 12개월 건축사 독립 수익화 가이드</h3>
+              <p class="book-lead">개인 브랜딩과 설계 외 수익 파이프라인, 개업 전 12개월 실행 로드맵을 담았습니다.</p>
+              <div class="book-foot">
+                <span class="chip chip-line">PDF 41p + Excel 5시트</span>
+                <a class="book-link" href="https://haja-research.github.io/" target="_blank" rel="noopener">허브에서 보기 <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <a class="book-thumb" href="https://haja-research.github.io/" target="_blank" rel="noopener" aria-label="4호 이직할까 버틸까 건축·부동산 커리어 선택법 — 공식 허브에서 보기">
+              <img src="assets/ebook-04.webp" alt="4호 표지 — 이직할까 버틸까? 건축·부동산 커리어 선택법" width="720" height="539" loading="lazy" decoding="async">
+            </a>
+            <div class="book-body">
+              <p class="book-kicker"><span class="book-no">04호</span><span class="book-cat">커리어 · 이직 의사결정</span></p>
+              <h3>이직할까 버틸까? 건축·부동산 커리어 선택법</h3>
+              <p class="book-lead">이직 고민 3가지 신호부터 버틸 조건·떠날 조건, 가중 점수법과 12주 실행까지 정리한 커리어 의사결정 참고서입니다.</p>
+              <div class="book-foot">
+                <span class="chip chip-line">PDF 41p + Excel 5시트</span>
+                <a class="book-link" href="https://haja-research.github.io/" target="_blank" rel="noopener">허브에서 보기 <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <a class="book-thumb" href="https://haja-research.github.io/" target="_blank" rel="noopener" aria-label="5호 시공·안전·구조 기준 수치 정리 — 공식 허브에서 보기">
+              <img src="assets/ebook-05.webp" alt="5호 표지 — 한 권으로 끝내는 시공·안전·구조 기준 수치 정리" width="720" height="539" loading="lazy" decoding="async">
+            </a>
+            <div class="book-body">
+              <p class="book-kicker"><span class="book-no">05호</span><span class="book-cat">시공 · 안전 · 구조 기준수치</span></p>
+              <h3>한 권으로 끝내는 시공·안전·구조 기준 수치 정리</h3>
+              <p class="book-lead">시험과 실무에서 반복되는 기준 수치 116개를 KCS·KDS·「산업안전보건기준에 관한 규칙」·건축법령 원문에서 확인해 정리했습니다.</p>
+              <div class="book-foot">
+                <span class="chip chip-line">PDF 44p + Excel 5시트</span>
+                <a class="book-link" href="https://haja-research.github.io/" target="_blank" rel="noopener">허브에서 보기 <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <a class="book-thumb" href="https://haja-research.github.io/" target="_blank" rel="noopener" aria-label="6호 소규모 건축 인허가 절차 가이드 — 공식 허브에서 보기">
+              <img src="assets/ebook-06.webp" alt="6호 표지 — 건축사가 정리한 소규모 건축 인허가 절차 가이드" width="720" height="539" loading="lazy" decoding="async">
+            </a>
+            <div class="book-body">
+              <p class="book-kicker"><span class="book-no">06호</span><span class="book-cat">소규모 건축 인허가</span></p>
+              <h3>건축사가 정리한 소규모 건축 인허가 절차 가이드</h3>
+              <p class="book-lead">허가인지 신고인지부터 확인하는 법. 연면적·용도지역·시설군·대수선 숫자 하나로 갈리는 인허가 판정을 5개 파트에 정리했습니다.</p>
+              <div class="book-foot">
+                <span class="chip chip-line">PDF 42p + Excel 5시트</span>
+                <a class="book-link" href="https://haja-research.github.io/" target="_blank" rel="noopener">허브에서 보기 <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <a class="book-thumb" href="https://haja-research.github.io/" target="_blank" rel="noopener" aria-label="7호 분양형 사업수지·PF 자금 모델 — 공식 허브에서 보기">
+              <img src="assets/ebook-07.webp" alt="7호 표지 — 건축사가 만든 분양형 사업수지·PF 자금 모델" width="720" height="539" loading="lazy" decoding="async">
+            </a>
+            <div class="book-body">
+              <p class="book-kicker"><span class="book-no">07호</span><span class="book-cat">분양형 사업수지 · PF</span></p>
+              <h3>건축사가 만든 분양형 사업수지·PF 자금 모델</h3>
+              <p class="book-lead">토지비·공사비·분양수입과 브릿지론·본PF·상환 시점을 0~37개월차 월별 현금흐름으로 연결한 사업성 검토 모델입니다.</p>
+              <div class="book-foot">
+                <span class="chip chip-line">PDF 43p + Excel 6시트</span>
+                <a class="book-link" href="https://haja-research.github.io/" target="_blank" rel="noopener">허브에서 보기 <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <a class="book-thumb" href="https://haja-research.github.io/" target="_blank" rel="noopener" aria-label="8호 건축설계 각론 실무 기준집 — 공식 허브에서 보기">
+              <img src="assets/ebook-08.webp" alt="8호 표지 — 건축사가 정리한 건축설계 각론 실무 기준집" width="720" height="539" loading="lazy" decoding="async">
+            </a>
+            <div class="book-body">
+              <p class="book-kicker"><span class="book-no">08호</span><span class="book-cat">건축설계 각론</span></p>
+              <h3>건축사가 정리한 건축설계 각론 실무 기준집</h3>
+              <p class="book-lead">인체치수·공통 모듈부터 주거·상업·교육·의료·숙박·산업 시설까지, 도면을 그리기 전후에 확인해야 할 용도별 기준을 담았습니다.</p>
+              <div class="book-foot">
+                <span class="chip chip-line">PDF 41p + Excel 5시트</span>
+                <a class="book-link" href="https://haja-research.github.io/" target="_blank" rel="noopener">허브에서 보기 <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card book-card-sale">
+            <a class="book-thumb" href="https://litt.ly/haja_research/sale/gEGgBVU" target="_blank" rel="noopener" aria-label="9호 인테리어 견적서 체크 15 — 리틀리에서 바로 받기">
+              <img src="assets/ebook-09.webp" alt="9호 표지 — 건축사가 알려주는 인테리어 견적서 체크 15" width="720" height="539" loading="lazy" decoding="async">
+            </a>
+            <div class="book-body">
+              <p class="book-kicker"><span class="book-no">09호</span><span class="book-cat">인테리어 견적</span></p>
+              <h3>건축사가 알려주는 인테리어 견적서 체크 15</h3>
+              <p class="book-lead">계약서에 서명하기 전에 견적서에서 확인해야 할 15가지. 입문서 PDF와 업체별 견적 비교 엑셀을 함께 드립니다.</p>
+              <div class="book-foot">
+                <span class="chip chip-gold">3,900원 · 즉시 다운로드</span>
+                <a class="book-link" href="https://litt.ly/haja_research/sale/gEGgBVU" target="_blank" rel="noopener">리틀리에서 받기 <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card book-card-sale">
+            <a class="book-thumb" href="https://litt.ly/haja_research/sale/nrn8vxL" target="_blank" rel="noopener" aria-label="10호 입주 사전점검 체크 30 — 리틀리에서 바로 받기">
+              <img src="assets/ebook-10.webp" alt="10호 표지 — 건축사가 알려주는 입주 사전점검 체크 30" width="720" height="539" loading="lazy" decoding="async">
+            </a>
+            <div class="book-body">
+              <p class="book-kicker"><span class="book-no">10호</span><span class="book-cat">입주 사전점검</span></p>
+              <h3>건축사가 알려주는 입주 사전점검 체크 30</h3>
+              <p class="book-lead">1~2시간 안에 세대를 돌며 확인할 체크 30가지와 사진 3컷 공식, 그대로 복사해 쓰는 하자 접수 문구 5종.</p>
+              <div class="book-foot">
+                <span class="chip chip-gold">3,900원 · 즉시 다운로드</span>
+                <a class="book-link" href="https://litt.ly/haja_research/sale/nrn8vxL" target="_blank" rel="noopener">리틀리에서 받기 <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card book-card-sale">
+            <a class="book-thumb" href="https://litt.ly/haja_research/sale/DDsWr9W" target="_blank" rel="noopener" aria-label="11호 위반건축물 양성화 체크 10 — 리틀리에서 바로 받기">
+              <img src="assets/ebook-11.webp" alt="11호 표지 — 건축사가 알려주는 위반건축물 양성화 체크 10" width="720" height="539" loading="lazy" decoding="async">
+            </a>
+            <div class="book-body">
+              <p class="book-kicker"><span class="book-no">11호</span><span class="book-cat">위반건축물 양성화</span></p>
+              <h3>건축사가 알려주는 위반건축물 양성화 체크 10</h3>
+              <p class="book-lead">특례법 대상 여부부터 사용승인 요건, 과태료까지 — 양성화 신고 전에 확인해야 할 10가지 기준을 정리했습니다.</p>
+              <div class="book-foot">
+                <span class="chip chip-gold">3,900원 · 즉시 다운로드</span>
+                <a class="book-link" href="https://litt.ly/haja_research/sale/DDsWr9W" target="_blank" rel="noopener">리틀리에서 받기 <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card book-card-sale">
+            <a class="book-thumb" href="https://litt.ly/haja_research/sale/81yT7Jk" target="_blank" rel="noopener" aria-label="12호 전세·매매 계약 전 점검 15 — 리틀리에서 바로 받기">
+              <img src="assets/ebook-12.webp" alt="12호 표지 — 건축사가 알려주는 전세·매매 계약 전 점검 15" width="720" height="539" loading="lazy" decoding="async">
+            </a>
+            <div class="book-body">
+              <p class="book-kicker"><span class="book-no">12호</span><span class="book-cat">전세·매매 계약 전 점검</span></p>
+              <h3>건축사가 알려주는 전세·매매 계약 전 점검 15</h3>
+              <p class="book-lead">서류 5 · 현장 7 · 특약·기록 3. 계약서에 도장 찍기 전에 확인해야 할 15가지를 정리한 입문서와 엑셀입니다.</p>
+              <div class="book-foot">
+                <span class="chip chip-gold">3,900원 · 즉시 다운로드</span>
+                <a class="book-link" href="https://litt.ly/haja_research/sale/81yT7Jk" target="_blank" rel="noopener">리틀리에서 받기 <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="standards-foot">
+          <p>1~8호 전권과 상세 소개는 공식 허브에서, 9~12호 3,900원 입문서는 리틀리 스토어에서 확인하세요.</p>
+          <div class="standards-actions">
+            <a class="btn btn-navy" href="https://haja-research.github.io/" target="_blank" rel="noopener">하자기준연구소 공식 허브 <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-gold" href="https://litt.ly/haja_research" target="_blank" rel="noopener">리틀리 스토어 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ CONTACT -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow">PROJECT INQUIRY</p>
+          <h2 id="contact-title">프로젝트 <em>문의</em></h2>
+          <p class="sec-lead">하자진단·물리실사·인허가·사업수지·도면 검토까지, 프로젝트의 성격과 규모·일정을 알려 주시면 검토 방향을 회신드립니다.</p>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="info-card">
+              <p class="info-kicker">E-MAIL</p>
+              <h3>이메일로 문의하기</h3>
+              <p class="info-mail"><a href="mailto:gna_leejk@naver.com">gna_leejk@naver.com</a></p>
+              <p class="info-desc">아래 문의 양식을 채워 <strong>‘문의 초안 복사’</strong>를 누른 뒤 메일 앱에 붙여넣어 보내 주세요. 별도 회원가입이나 유료 폼 서버 없이 0원으로 동작합니다.</p>
+              <div class="info-actions">
+                <a class="btn btn-navy btn-sm" href="mailto:gna_leejk@naver.com?subject=%5B%EB%8C%80%EB%A5%9C%EA%B1%B4%EC%B6%95%5D%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EB%AC%B8%EC%9D%98">메일 앱 열기 <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <p class="info-kicker">KMONG ENTERPRISE</p>
+              <h3>크몽 엔터프라이즈 · 협업</h3>
+              <p class="info-desc">외주 프로젝트와 협업 제안은 크몽 엔터프라이즈 프로필에서도 확인하실 수 있습니다. 실무 기준집 제작·감수, 공동 프로젝트 문의도 같은 이메일로 받습니다.</p>
+              <div class="info-actions">
+                <a class="btn btn-ghost btn-sm" href="https://kmong.com/@하자기준연구소" target="_blank" rel="noopener">크몽 프로필 보기 <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+
+            <ul class="info-notes">
+              <li>처음 연락 시: <strong>프로젝트 위치 · 용도/규모 · 희망 일정 · 문의 유형</strong>을 함께 적어 주시면 좋습니다.</li>
+              <li>자료는 일반 실무 참고 기준으로 작성하며, <strong>법률 자문·공식 감정서</strong>를 대신하지 않습니다.</li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <label for="cf-name">성함 / 소속 <span>선택</span></label>
+              <input id="cf-name" name="name" type="text" autocomplete="organization" placeholder="예: 홍길동 / ○○개발">
+            </div>
+            <div class="form-row">
+              <label for="cf-contact">연락처 <span>선택</span></label>
+              <input id="cf-contact" name="contact" type="text" autocomplete="email" placeholder="이메일 또는 전화번호">
+            </div>
+            <div class="form-row">
+              <label for="cf-type">문의 유형</label>
+              <select id="cf-type" name="type">
+                <option value="하자진단 · 분쟁 대비">하자진단 · 분쟁 대비</option>
+                <option value="물리실사 (TDD)">물리실사 (TDD)</option>
+                <option value="소규모 건축 인허가 · 용도변경 · 대수선">소규모 건축 인허가 · 용도변경 · 대수선</option>
+                <option value="분양형 사업수지 · PF 자금 모델링">분양형 사업수지 · PF 자금 모델링</option>
+                <option value="건축설계 각론 · 도면 검토">건축설계 각론 · 도면 검토</option>
+                <option value="협업 · 기타 문의">협업 · 기타 문의</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="cf-msg">프로젝트 개요</label>
+              <textarea id="cf-msg" name="message" rows="5" placeholder="예: 인천 소재 근린생활시설 매입 전 물리실사(TDD) 검토, 2027년 1월 중 희망&#10;위치 · 규모 · 일정 · 궁금한 점을 자유롭게 적어 주세요."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-gold btn-lg" type="button" id="copyDraft">문의 초안 복사 <span aria-hidden="true">⧉</span></button>
+              <a class="btn btn-navy btn-lg" id="mailtoLink" href="mailto:gna_leejk@naver.com?subject=%5B%EB%8C%80%EB%A5%9C%EA%B1%B4%EC%B6%95%5D%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EB%AC%B8%EC%9D%98">메일로 보내기 <span aria-hidden="true">↗</span></a>
+            </div>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            <p class="form-privacy">입력한 내용은 브라우저 안에서만 초안으로 만들어지며, 어디에도 전송·저장되지 않습니다.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================== FOOTER -->
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <p class="footer-logo">대륜건축</p>
+        <p class="footer-role">건축사 · 법원감정인 <span aria-hidden="true">|</span> 건축·개발 실무 13년</p>
+        <p class="footer-track">전자책 브랜드 ‘하자기준연구소’ 운영</p>
+        <p class="footer-line">법령과 현장 사이의 기준을, 문서와 설계로 남깁니다.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="바로가기">
+        <p class="footer-head">바로가기</p>
+        <a href="#services">주요 수행 분야</a>
+        <a href="#credentials">자격 · 선정 · 협업</a>
+        <a href="#standards">실무 기준집 아카이브</a>
+        <a href="#contact">프로젝트 문의</a>
+      </nav>
+
+      <nav class="footer-nav" aria-label="하자기준연구소 채널">
+        <p class="footer-head">하자기준연구소</p>
+        <a href="https://haja-research.github.io/" target="_blank" rel="noopener">공식 허브 <span aria-hidden="true">↗</span></a>
+        <a href="https://litt.ly/haja_research" target="_blank" rel="noopener">리틀리 스토어 <span aria-hidden="true">↗</span></a>
+        <a href="https://kmong.com/@하자기준연구소" target="_blank" rel="noopener">크몽 프로필 <span aria-hidden="true">↗</span></a>
+        <a href="mailto:gna_leejk@naver.com">gna_leejk@naver.com</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 대륜건축. All rights reserved.</p>
+      <p>본 사이트의 자료는 일반 실무 참고 정보이며, 법률·세무 자문이나 공식 감정서를 대신하지 않습니다. 모든 예시는 가상입니다.</p>
+    </div>
+  </footer>
+
+  <script src="assets/main.js" defer></script>
+</body>
+</html>
