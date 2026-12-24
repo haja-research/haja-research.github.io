@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="대륜건축">
-  <rect width="64" height="64" rx="12" fill="#0F1E33"/>
-  <rect x="0" y="0" width="6" height="64" fill="#C8A45D"/>
-  <path d="M16 27 L34 14 L52 27" fill="none" stroke="#C8A45D" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
-  <rect x="19" y="30" width="4.5" height="18" fill="#F3F1EA"/>
-  <rect x="29.75" y="30" width="4.5" height="18" fill="#F3F1EA"/>
-  <rect x="40.5" y="30" width="4.5" height="18" fill="#F3F1EA"/>
-  <rect x="14" y="50" width="36" height="3.6" rx="1" fill="#C8A45D"/>
+  <rect width="64" height="64" rx="12" fill="#4B5E50"/>
+  <rect x="0" y="0" width="6" height="64" fill="#EBCDA9"/>
+  <path d="M16 27 L34 14 L52 27" fill="none" stroke="#EBCDA9" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="19" y="30" width="4.5" height="18" fill="#FAF6F0"/>
+  <rect x="29.75" y="30" width="4.5" height="18" fill="#FAF6F0"/>
+  <rect x="40.5" y="30" width="4.5" height="18" fill="#FAF6F0"/>
+  <rect x="14" y="50" width="36" height="3.6" rx="1" fill="#EBCDA9"/>
 </svg>
