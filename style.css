@@ -447,7 +447,7 @@ a {
   letter-spacing: 0.01em;
 }
 
-/* Hero — 7 covers fan */
+/* Hero — 8 covers fan */
 .hero-art {
   position: relative;
   display: flex;
@@ -554,6 +554,14 @@ a {
   transform-origin: 0 100%;
 }
 
+.fan-8 {
+  left: 33%;
+  top: 17%;
+  width: 34%;
+  z-index: 2;
+  transform: rotate(0.8deg);
+}
+
 .book-fan:hover .fan-1 {
   transform: rotate(-1.2deg) translateY(-8px);
 }
@@ -580,6 +588,10 @@ a {
 
 .book-fan:hover .fan-7 {
   transform: rotate(18deg) translate(9px, -3px);
+}
+
+.book-fan:hover .fan-8 {
+  transform: rotate(0.8deg) translateY(-4px);
 }
 
 .fan-badge {
@@ -1008,6 +1020,36 @@ a {
   line-height: 1.7;
 }
 
+/* ------------------------------------------------------------ Lite guide */
+.lite {
+  background: var(--paper);
+}
+
+.lite-card {
+  max-width: 960px;
+  margin: 0 auto;
+  border-top: 4px solid var(--gold-500);
+}
+
+.lite-card h3 {
+  font-size: clamp(22px, 2.5vw, 30px);
+}
+
+.nw {
+  white-space: nowrap;
+}
+
+.text-link {
+  color: var(--gold-700);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.text-link:hover {
+  color: var(--navy-800);
+}
+
 /* -------------------------------------------------------------------- FAQ */
 .faq {
   background: var(--white);
@@ -1321,6 +1363,12 @@ a {
   gap: 26px;
 }
 
+.cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
 .cta-band .eyebrow {
   color: var(--gold-400);
   margin-bottom: 12px;
@@ -1561,6 +1609,10 @@ a {
   }
 
   .cta-inner .btn {
+    width: 100%;
+  }
+
+  .cta-actions {
     width: 100%;
   }
 }
