@@ -4,7 +4,8 @@
    · 크몽 승인·판매 개시에 맞춰 2026-12-24 실제 공개 URL로 교체했습니다.
      (3~8호 승인 완료 · 1·2호는 승인 대기 중이라 프로필 주소 유지)
    · 15호는 크몽이 아닌 리틀리 입문 가이드(3,900원)로 판매합니다.
-   · 사이트 전체(헤더·히어로·각 책 카드·하단 CTA)의 버튼 href가 이 값으로
+   · 공식 SNS 채널(Threads · Instagram · YouTube) 링크도 함께 관리합니다.
+   · 사이트 전체(헤더·히어로·각 책 카드·공식 채널 섹션·하단 CTA·푸터)의 버튼 href가 이 값으로
      한 번에 바뀝니다. (index.html의 href는 JS 미실행 환경용 기본값)
    ========================================================================== */
 window.HAJA_LINKS = {
@@ -18,5 +19,8 @@ window.HAJA_LINKS = {
   book7: "https://kmong.com/gig/980101",
   book8: "https://kmong.com/gig/980187",
   book15: "https://litt.ly/haja_research/sale/pbkutPd",
-  littly: "https://litt.ly/haja_research"
+  littly: "https://litt.ly/haja_research",
+  threads: "https://www.threads.com/@haja.research",
+  instagram: "https://www.instagram.com/haja.research/",
+  youtube: "https://www.youtube.com/@haja-research"
 };
