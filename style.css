@@ -328,6 +328,18 @@ a {
   box-shadow: 0 8px 18px -10px rgba(168, 81, 44, 0.65);
 }
 
+.brand-mark--facade {
+  background: linear-gradient(150deg, #1d3157 0%, #11203d 55%, #0a152a 100%);
+  color: #ddb25c;
+  box-shadow: 0 8px 18px -10px rgba(17, 32, 61, 0.6);
+}
+
+.brand-mark--facade svg {
+  display: block;
+  width: 30px;
+  height: 30px;
+}
+
 .brand-text {
   display: flex;
   flex-direction: column;
@@ -1371,7 +1383,7 @@ a {
 
 .bonus-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
 }
 
@@ -1425,9 +1437,67 @@ a {
   font-size: 13px;
 }
 
+.bonus-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.bonus-card--jazz {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.bonus-thumb {
+  flex: 0 0 116px;
+  margin: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--shadow-thumb);
+}
+
+.bonus-thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.bonus-main {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.ai-tag {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--sand);
+  color: var(--muted);
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+
 @media (max-width: 860px) {
   .bonus-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .bonus-card--jazz {
+    flex-direction: column;
+  }
+
+  .bonus-thumb {
+    flex: none;
+    width: 132px;
   }
 }
 
