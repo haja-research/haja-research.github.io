@@ -1443,10 +1443,19 @@ a {
   gap: 8px;
 }
 
-.bonus-card--jazz {
+.bonus-card--jazz,
+.bonus-card--media {
   flex-direction: row;
   align-items: flex-start;
   gap: 18px;
+}
+
+.bonus-card--media {
+  grid-column: 1 / -1;
+}
+
+.bonus-card--media .bonus-thumb {
+  flex: 0 0 150px;
 }
 
 .bonus-thumb {
@@ -1491,11 +1500,13 @@ a {
 }
 
 @media (max-width: 520px) {
-  .bonus-card--jazz {
+  .bonus-card--jazz,
+  .bonus-card--media {
     flex-direction: column;
   }
 
-  .bonus-thumb {
+  .bonus-thumb,
+  .bonus-card--media .bonus-thumb {
     flex: none;
     width: 132px;
   }

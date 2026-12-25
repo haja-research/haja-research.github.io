@@ -28,6 +28,8 @@ window.HAJA_LINKS = {
   book14: "https://litt.ly/haja_research/sale/SohURfu",
   book18: "https://litt.ly/haja_research/sale/0GEJeJY",
   book18r: "https://www.latpeed.com/products/lt9O4",
+  notion1: "https://litt.ly/haja_research/sale/mlVpe1k",
+  notion1r: "https://www.latpeed.com/products/ZpdV7",
   sheet01: "https://litt.ly/haja_research/sale/c7OdYyd",
   littly: "https://litt.ly/haja_research",
   threads: "https://www.threads.com/@haja.research",
