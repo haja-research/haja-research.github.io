@@ -1350,6 +1350,87 @@ a {
   line-height: 1.75;
 }
 
+
+/* ------------------------------------------------------- Bonus (번외) */
+.bonus {
+  background: var(--white);
+  padding: clamp(46px, 6vw, 78px) 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.track-pill--bonus {
+  background: var(--cream-2);
+  color: var(--muted);
+  border: 1px solid var(--line-strong);
+}
+
+.bonus .sec-head {
+  margin-bottom: clamp(24px, 3vw, 36px);
+}
+
+.bonus-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.bonus-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  padding: clamp(18px, 2vw, 24px);
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+}
+
+.bonus-card h3 {
+  margin: 2px 0 4px;
+  font-family: var(--font-serif);
+  font-size: clamp(17px, 1.8vw, 20px);
+  font-weight: 700;
+  line-height: 1.42;
+  letter-spacing: -0.02em;
+  color: var(--espresso);
+  word-break: keep-all;
+}
+
+.bonus-lead {
+  margin: 0 0 10px;
+  color: var(--ink-2);
+  font-size: 13.5px;
+  line-height: 1.68;
+  word-break: keep-all;
+}
+
+.bonus-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px dashed var(--line-strong);
+}
+
+.bonus-foot .price {
+  margin: 0;
+}
+
+.bonus-foot .btn {
+  padding: 10px 16px;
+  font-size: 13px;
+}
+
+@media (max-width: 860px) {
+  .bonus-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* ------------------------------------------------------ Columns (최신 칼럼) */
 .columns {
   background: var(--white);
