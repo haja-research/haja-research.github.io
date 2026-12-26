@@ -882,6 +882,46 @@ a {
   white-space: normal;
 }
 
+/* ------------------------------------------------------------ Quote strip */
+.quote-strip {
+  background: var(--cream);
+  padding: clamp(18px, 2.6vw, 28px) 0 0;
+}
+
+.quote-strip-fig {
+  margin: 0;
+  padding: clamp(16px, 2.3vw, 24px) clamp(18px, 2.8vw, 30px) clamp(14px, 2vw, 20px)
+    clamp(20px, 3vw, 32px);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--terra-500);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  background: linear-gradient(180deg, #fffdf9 0%, var(--cream-2) 100%);
+  box-shadow: var(--shadow-soft);
+}
+
+.quote-strip-text {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(15.5px, 1.9vw, 19px);
+  font-weight: 600;
+  line-height: 1.64;
+  letter-spacing: -0.01em;
+  color: var(--espresso);
+  word-break: keep-all;
+}
+
+.quote-strip-text p {
+  margin: 0;
+}
+
+.quote-strip-source {
+  margin: 10px 0 0;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
 /* ----------------------------------------------------------------- Trust */
 .trust {
   background: var(--white);
