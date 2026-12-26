@@ -42,6 +42,8 @@ window.HAJA_LINKS = {
   notion1p: "https://www.latpeed.com/products/ZpdV7/pay",
   sheet01p: "https://www.latpeed.com/products/B7EiZ/pay",
   littly: "https://litt.ly/haja_research",
+  /* 카카오 오픈채팅 1:1 상담(참여 비밀번호: haja) */
+  consult: "https://open.kakao.com/o/sQMpe72i",
   threads: "https://www.threads.com/@haja.research",
   instagram: "https://www.instagram.com/haja.research/",
   youtube: "https://www.youtube.com/@haja-research"

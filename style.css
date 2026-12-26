@@ -2564,6 +2564,251 @@ a {
   color: #f3b58f;
 }
 
+/* ----------------------------------------------------------- Live consult */
+.consult {
+  background: linear-gradient(180deg, var(--cream-2) 0%, var(--cream) 100%);
+}
+
+.consult-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 2.4vw, 24px);
+  align-items: stretch;
+}
+
+.consult-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: clamp(22px, 3.2vw, 38px);
+  border-radius: 24px;
+}
+
+.consult-card--kakao {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: radial-gradient(75% 120% at 100% 0%, rgba(233, 162, 125, 0.28), transparent 60%),
+    linear-gradient(125deg, #2e2723 0%, #4a3427 100%);
+  color: #f2e6d8;
+  box-shadow: 0 34px 64px -48px rgba(46, 39, 35, 0.7);
+}
+
+.consult-card--form {
+  border: 1px solid var(--line);
+  background: var(--white);
+  box-shadow: var(--shadow-card);
+}
+
+.consult-kicker {
+  margin: 0 0 10px;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--terra-600);
+}
+
+.consult-card--kakao .consult-kicker {
+  color: #e9a27d;
+}
+
+.consult-card h3 {
+  margin: 0 0 12px;
+  font-family: var(--font-serif);
+  font-size: clamp(21px, 2.3vw, 27px);
+  font-weight: 700;
+  line-height: 1.32;
+  letter-spacing: -0.02em;
+  word-break: keep-all;
+}
+
+.consult-card--kakao h3 {
+  color: #fff4e8;
+}
+
+.consult-lead {
+  margin: 0 0 20px;
+  font-size: 15px;
+  line-height: 1.78;
+  color: var(--muted);
+  word-break: keep-all;
+}
+
+.consult-card--kakao .consult-lead {
+  color: rgba(242, 230, 216, 0.9);
+}
+
+.consult-qr {
+  padding: 10px;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 20px 38px -22px rgba(0, 0, 0, 0.55);
+}
+
+.consult-qr img {
+  display: block;
+  width: clamp(168px, 40vw, 212px);
+  height: auto;
+  border-radius: 10px;
+}
+
+.consult-cta {
+  margin-top: 22px;
+}
+
+.consult-pass {
+  margin: 14px 0 0;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #f3c7a9;
+}
+
+.consult-pass strong {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff4e8;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  letter-spacing: 0.06em;
+}
+
+.consult-foot {
+  margin: 12px 0 0;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--muted);
+  word-break: keep-all;
+}
+
+.consult-card--kakao .consult-foot {
+  color: rgba(242, 230, 216, 0.66);
+}
+
+.consult-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.consult-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.consult-field label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-2);
+}
+
+.consult-field label span,
+.consult-field label em {
+  margin-left: 4px;
+  font-style: normal;
+  font-size: 11.5px;
+}
+
+.consult-field label span {
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.consult-field label em {
+  font-weight: 700;
+  color: var(--terra-600);
+}
+
+.consult-field input,
+.consult-field select,
+.consult-field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: #fffdf9;
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.5;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.consult-field textarea {
+  min-height: 108px;
+  resize: vertical;
+}
+
+.consult-field input::placeholder,
+.consult-field textarea::placeholder {
+  color: #a2968a;
+}
+
+.consult-field input:focus,
+.consult-field select:focus,
+.consult-field textarea:focus {
+  outline: none;
+  border-color: var(--terra-500);
+  box-shadow: 0 0 0 3px rgba(198, 106, 67, 0.16);
+}
+
+.consult-submit {
+  width: 100%;
+  margin-top: 2px;
+  border: 0;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.consult-mail {
+  margin: 14px 0 0;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+.consult-mail a {
+  font-weight: 700;
+  color: var(--terra-700);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Hero · 실시간 상담 강조 칩 */
+.hero-consult-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 14px;
+  padding: 9px 18px 9px 15px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #5c7462 0%, #44594a 100%);
+  color: #fff8ef;
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  box-shadow: 0 14px 26px -16px rgba(68, 89, 74, 0.72);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.hero-consult-chip::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ffd9c2;
+  box-shadow: 0 0 0 4px rgba(255, 217, 194, 0.22);
+}
+
+.hero-consult-chip:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 30px -16px rgba(68, 89, 74, 0.8);
+}
+
 /* ------------------------------------------------------------- Responsive */
 @media (max-width: 1080px) and (min-width: 861px) {
   .nav {
@@ -2572,6 +2817,16 @@ a {
 
   .nav a {
     font-size: 13px;
+  }
+}
+
+@media (max-width: 940px) and (min-width: 861px) {
+  .nav {
+    display: none;
+  }
+
+  .header-cta {
+    margin-left: auto;
   }
 }
 
@@ -2654,6 +2909,10 @@ a {
     padding: 0 0 16px;
     border-right: 0;
     border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+  }
+
+  .consult-grid {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -2792,6 +3051,11 @@ a {
   }
 
   .partner-actions .btn {
+    width: 100%;
+  }
+
+  .consult-cta,
+  .consult-submit {
     width: 100%;
   }
 
