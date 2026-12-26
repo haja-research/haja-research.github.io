@@ -1075,19 +1075,6 @@ a {
   box-shadow: var(--shadow-card);
 }
 
-.book::before {
-  content: attr(data-num);
-  position: absolute;
-  top: -6px;
-  right: 20px;
-  font-family: var(--font-serif);
-  font-size: clamp(76px, 9vw, 128px);
-  font-weight: 700;
-  line-height: 1;
-  color: rgba(198, 106, 67, 0.075);
-  pointer-events: none;
-  user-select: none;
-}
 
 .book-media {
   display: flex;
