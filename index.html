@@ -212,7 +212,7 @@
   /* Photo consult */
   .consult { background: #fff; border: 1px solid var(--line); border-top: 2px solid var(--steel); padding: 34px 34px; display: grid; grid-template-columns: 1fr 190px; gap: 32px; align-items: center; }
   .consult .kicker { font-size: 10.5px; font-weight: 700; letter-spacing: 0.2em; color: var(--steel); }
-  .consult h2 { font-size: 26px; font-weight: 800; color: var(--deep); letter-spacing: -0.03em; line-height: 1.3; margin-top: 8px; }
+  .consult h2 { font-size: 26px; font-weight: 800; color: var(--deep); letter-spacing: -0.03em; line-height: 1.3; margin-top: 8px; word-break: keep-all; }
   .consult p { font-size: 13.5px; line-height: 1.8; color: #4B5B6F; margin-top: 10px; max-width: 560px; word-break: keep-all; }
   .consult .btn-steel { margin-top: 20px; }
   .consult img { width: 100%; height: auto; border: 1px solid var(--line); background: #fff; }
@@ -352,12 +352,12 @@
       </a>
       <nav class="nav" aria-label="주요 메뉴">
         <a href="#home" class="active">HOME</a>
+        <a href="#photo">사진 판정</a>
         <a href="#about">소개</a>
         <a href="#work">핵심업무</a>
         <a href="#cases">실무사례</a>
         <a href="#guides">가이드</a>
         <a href="#column">칼럼</a>
-        <a href="#photo">사진 판정</a>
         <a href="/daeryun/" class="nav-box">대륜건축 ↗</a>
       </nav>
       <button class="menu-btn" id="menuBtn" aria-label="메뉴" aria-expanded="false">
@@ -366,12 +366,12 @@
     </div>
     <nav class="mobile-nav" id="mobileNav" aria-label="모바일 메뉴">
       <a href="#home">HOME</a>
+      <a href="#photo">사진 판정</a>
       <a href="#about">소개</a>
       <a href="#work">핵심업무</a>
       <a href="#cases">실무사례</a>
       <a href="#guides">가이드</a>
       <a href="#column">칼럼</a>
-      <a href="#photo">사진 판정</a>
       <a href="/daeryun/">대륜건축 ↗</a>
     </nav>
   </header>
@@ -435,6 +435,21 @@
             </span>
           </span>
         </a>
+      </div>
+    </section>
+
+    <!-- Open chat photo check (top) -->
+    <section class="section" id="photo">
+      <div class="container">
+        <div class="consult">
+          <div>
+            <p class="kicker">PHOTO CHECK · 사진 판정</p>
+            <h2>오픈카톡방에 하자 사진 올리고, 판정받기</h2>
+            <p>전세·입주·인테리어·위반건축물·하자까지, 오픈카톡방에 하자 사진을 올려 주시면 영업 전화 없이 기준에 해당하는지 판정부터 알려드립니다.</p>
+            <a class="btn-steel" href="https://open.kakao.com/o/sQMpe72i" target="_blank" rel="noopener">오픈카톡방에 하자 사진 올리고, 판정받기 <span>→</span></a>
+          </div>
+          <img src="/assets/openchat-qr.png" alt="오픈카톡방에 하자 사진 올리고 판정받는 QR 코드" loading="lazy" width="190" height="190">
+        </div>
       </div>
     </section>
 
@@ -576,21 +591,6 @@
       </div>
     </section>
 
-    <!-- 5. Open chat photo check -->
-    <section class="section" id="photo">
-      <div class="container">
-        <div class="consult">
-          <div>
-            <p class="kicker">PHOTO CHECK · 사진 판정</p>
-            <h2>오픈카톡방에 하자 사진 올리고, 판정받기</h2>
-            <p>전세·입주·인테리어·위반건축물·하자까지, 오픈카톡방에 하자 사진을 올려 주시면 영업 전화 없이 기준에 해당하는지 판정부터 알려드립니다.</p>
-            <a class="btn-steel" href="https://open.kakao.com/o/sQMpe72i" target="_blank" rel="noopener">오픈카톡방에 하자 사진 올리고, 판정받기 <span>→</span></a>
-          </div>
-          <img src="/assets/openchat-qr.png" alt="오픈카톡방에 하자 사진 올리고 판정받는 QR 코드" loading="lazy" width="190" height="190">
-        </div>
-      </div>
-    </section>
-
     <!-- FAQ -->
     <section class="section faq" id="faq">
       <div class="container">
@@ -621,6 +621,8 @@
     <ul class="quick-list">
       <li class="active"><a href="#home">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.5 12 3.5l8.5 7v9.5a1 1 0 0 1-1 1h-5v-6h-5v6h-5a1 1 0 0 1-1-1z"/></svg>홈</a></li>
+      <li><a href="#photo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a7.5 7.5 0 0 1-11 6.6L4 20l1.4-4.6A7.5 7.5 0 1 1 20 12z"/><path d="M9 11h6M9 14h4"/></svg>사진 판정</a></li>
       <li><a href="#about">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V6l7-3 7 3v15"/><path d="M2.5 21h19"/><path d="M9 9.5h2M13 9.5h2M9 13.5h2M13 13.5h2M10.5 21v-3.5h3V21"/></svg>소개</a></li>
       <li><a href="#work">
@@ -631,8 +633,6 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5h10.5A2.5 2.5 0 0 1 18 7v13H7.5A2.5 2.5 0 0 1 5 17.5z"/><path d="M5 17.5A2.5 2.5 0 0 1 7.5 15H18"/></svg>가이드</a></li>
       <li><a href="#column">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1-4.5L16.5 4a2.1 2.1 0 0 1 3 3L8 18.5z"/><path d="M14 6.5l3.5 3.5"/><path d="M4 20h16"/></svg>칼럼</a></li>
-      <li><a href="#photo">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a7.5 7.5 0 0 1-11 6.6L4 20l1.4-4.6A7.5 7.5 0 1 1 20 12z"/><path d="M9 11h6M9 14h4"/></svg>사진 판정</a></li>
       <li><a href="/daeryun/">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9l8-5 8 5v12"/><path d="M2.5 21h19"/><path d="M9.5 21v-6h5v6"/></svg><span>대륜건축</span>
         <span class="ext">↗</span></a></li>
@@ -790,7 +790,7 @@ document.getElementById('channels').innerHTML = CHANNELS.map(function(c){
 
 /* Scroll spy */
 (function(){
-  var ids=['home','about','work','cases','guides','column','photo'];
+  var ids=['home','photo','about','work','cases','guides','column'];
   var links=document.querySelectorAll('.nav a[href^="#"]');
   function setActive(id){
     links.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href')==='#'+id); });
