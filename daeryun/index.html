@@ -82,16 +82,109 @@
 
   /* Hero */
   .main { padding-top: 68px; }
-  .hero { padding-top: 42px; }
-  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 0.22em; color: var(--grey); display: flex; align-items: center; gap: 10px; }
-  .eyebrow::before { content: ''; width: 18px; height: 1.5px; background: var(--steel); display: inline-block; }
-  .hero-row { display: flex; align-items: center; justify-content: space-between; gap: 32px; margin-top: 14px; }
-  .hero-title { font-size: 58px; font-weight: 800; color: var(--deep); letter-spacing: -0.035em; line-height: 1.14; word-break: keep-all; }
-  .hero-sub { flex: 0 0 auto; width: 292px; font-size: 14.5px; line-height: 1.78; color: var(--grey); font-weight: 400; padding-top: 4px; letter-spacing: -0.015em; }
-  .hero-figure { margin-top: 28px; }
-  .hero-img-wrap { width: 100%; aspect-ratio: 16 / 6.2; overflow: hidden; border-radius: 2px; background: var(--sky); }
-  .hero-img-wrap img { width: 100%; height: 100%; object-fit: cover; object-position: center 52%; }
-  .hero-caption { text-align: right; font-size: 10.5px; color: #94A3B8; margin-top: 8px; letter-spacing: 0.01em; }
+  /* Hero 3D (mobile-first: stacked) */
+  .hero3d { position: relative; display: flex; flex-direction: column; overflow: hidden; padding-bottom: 26px; background: linear-gradient(180deg, #070D18 0%, #0A1526 58%, #0E1B31 100%); }
+  .hero3d-stage { order: 2; position: relative; width: calc(100% - 32px); max-width: 1000px; margin: 18px auto 0; aspect-ratio: 1344 / 756; border-radius: 8px; overflow: hidden; border: 1px solid rgba(126,170,222,.25); box-shadow: 0 18px 48px rgba(0,0,0,.45); container-type: inline-size; }
+  .hero3d-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  .hero3d-shade { display: none; }
+  .hero3d-inner { display: contents; }
+  .hero3d-copy { order: 1; width: 100%; max-width: 1000px; margin: 0 auto; padding: 24px 16px 0; }
+  .hero3d-eyebrow { display: flex; align-items: center; gap: 9px; font-size: 10.5px; font-weight: 600; letter-spacing: 0.14em; color: #9DB5CE; }
+  .hero3d-eyebrow::before { content: ''; width: 16px; height: 1.5px; background: #6FA9E2; flex: 0 0 auto; }
+  .hero3d-title { margin-top: 12px; font-size: 42px; font-weight: 800; line-height: 1.08; letter-spacing: -0.04em; color: #FFFFFF; }
+  .hero3d-sub { margin-top: 14px; max-width: 460px; font-size: 13.5px; font-weight: 500; line-height: 1.65; letter-spacing: -0.012em; color: rgba(221,233,247,.84); word-break: keep-all; }
+  .hero3d-cta { display: inline-flex; align-items: center; gap: 9px; margin-top: 20px; padding: 12px 19px; font-size: 13.5px; font-weight: 700; letter-spacing: -0.01em; color: #FFFFFF; background: rgba(255,255,255,.07); border: 1px solid rgba(176,210,244,.55); border-radius: 4px; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); transition: background .2s, border-color .2s; }
+  .hero3d-cta span { transition: transform .2s; }
+  .hero3d-cta:hover, .hero3d-cta:focus-visible { background: rgba(111,169,226,.24); border-color: #A8CEF5; }
+  .hero3d-cta:hover span { transform: translateX(4px); }
+
+  /* 5 diagnostic pins (mobile: small dots + active ring) */
+  .hero3d-pins { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+  .pin { position: absolute; left: var(--x); top: var(--y); width: 28px; height: 28px; margin: -14px 0 0 -14px; padding: 0; border: none; background: none; cursor: pointer; pointer-events: auto; -webkit-tap-highlight-color: transparent; }
+  .pin:focus { outline: none; }
+  .pin-ring { position: absolute; left: 50%; top: 50%; width: 11px; height: 11px; margin: -5.5px 0 0 -5.5px; border-radius: 50%; border: 1.5px solid rgba(172,212,250,.88); background: rgba(10,26,48,.35); transition: width .28s, height .28s, margin .28s, border-color .28s, box-shadow .28s, background .28s; }
+  .pin-tag { display: none; }
+  .pin.active .pin-ring, .pin:hover .pin-ring, .pin:focus-visible .pin-ring { width: 30px; height: 30px; margin: -15px 0 0 -15px; border: 2px solid #BFE0FF; background: rgba(111,169,226,.16); box-shadow: 0 0 0 4px rgba(111,169,226,.22), 0 0 22px rgba(130,190,255,.7); animation: pinGlow 1.8s ease-in-out infinite; }
+  @keyframes pinGlow { 0%, 100% { box-shadow: 0 0 0 3px rgba(111,169,226,.20), 0 0 16px rgba(130,190,255,.55); } 50% { box-shadow: 0 0 0 6px rgba(111,169,226,.10), 0 0 26px rgba(150,205,255,.85); } }
+
+  /* Hero prompt */
+  .hero3d-prompt { order: 3; width: 100%; max-width: 1000px; margin: 0 auto; padding: 20px 16px 0; }
+  .hp-kicker { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; color: #8FA8C4; }
+  .hp-q { margin-top: 6px; font-size: 24px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.25; color: #7BB4EC; }
+  .hp-desc { margin-top: 8px; font-size: 12.5px; line-height: 1.65; color: rgba(196,212,230,.72); word-break: keep-all; }
+
+  /* Diagnostic preview card (mobile: glass card + horizontal chip scroller) */
+  .hero3d-preview { order: 4; width: calc(100% - 32px); max-width: 1000px; margin: 16px auto 0; padding: 13px 12px 12px; background: rgba(9,20,38,.62); border: 1px solid rgba(128,170,220,.30); border-radius: 8px; -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); box-shadow: 0 16px 40px rgba(0,0,0,.35); }
+  .pv-head { display: flex; align-items: center; justify-content: space-between; padding: 0 2px; font-size: 13px; font-weight: 700; letter-spacing: -0.01em; color: #F2F7FD; }
+  .pv-bar { position: relative; height: 3px; margin: 10px 2px 0; background: rgba(255,255,255,.14); border-radius: 2px; overflow: hidden; }
+  .pv-bar i { position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: linear-gradient(90deg, #4E8FD8 0%, #9ACBFB 100%); border-radius: 2px; }
+  .pv-list { position: relative; list-style: none; display: flex; gap: 8px; margin: 12px 0 0; padding: 0 2px 2px; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .pv-list::-webkit-scrollbar { display: none; }
+  .pv-list li { flex: 0 0 auto; }
+  .pv-list button { display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; font-family: inherit; font-size: 12px; font-weight: 600; letter-spacing: -0.01em; color: rgba(214,228,244,.78); white-space: nowrap; background: rgba(255,255,255,.05); border: 1px solid rgba(140,180,225,.26); border-radius: 99px; cursor: pointer; transition: background .2s, border-color .2s, color .2s; }
+  .pv-list button b { font-size: 10px; font-weight: 700; letter-spacing: 0.06em; color: #79B2EA; }
+  .pv-list li.active button { color: #FFFFFF; background: linear-gradient(135deg, rgba(56,110,175,.92), rgba(28,66,112,.92)); border-color: rgba(160,206,250,.85); }
+  .pv-list li.active button b { color: #C6E3FF; }
+
+  @media (min-width: 760px) {
+    .hero3d-copy { padding: 32px 20px 0; }
+    .hero3d-eyebrow { font-size: 12px; gap: 10px; }
+    .hero3d-title { margin-top: 14px; font-size: 58px; }
+    .hero3d-sub { margin-top: 16px; max-width: 520px; font-size: 15.5px; }
+    .hero3d-cta { margin-top: 24px; padding: 13px 22px; font-size: 14.5px; }
+    .hero3d-prompt { padding: 24px 20px 0; }
+    .hp-q { font-size: 30px; }
+    .hero3d-preview { padding: 14px 16px 14px; }
+  }
+  @media (min-width: 1200px) {
+    .hero3d { display: block; padding: 0; background: linear-gradient(100deg, #070D18 0%, #0A1424 46%, #0E1B31 100%); }
+    .hero3d-stage { width: 100%; max-width: 1500px; margin: 0 auto; border: none; border-radius: 0; box-shadow: none; }
+    .hero3d-shade { display: block; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, rgba(7,13,24,.95) 0%, rgba(7,13,24,.82) 20%, rgba(7,13,24,.34) 42%, rgba(7,13,24,0) 56%), linear-gradient(0deg, rgba(6,11,21,.74) 0%, rgba(6,11,21,.20) 19%, rgba(6,11,21,0) 36%), linear-gradient(180deg, rgba(6,11,21,.55) 0%, rgba(6,11,21,0) 14%); }
+    .hero3d-inner { display: block; position: absolute; inset: 0; z-index: 3; max-width: 1000px; margin: 0 auto; pointer-events: none; }
+    .hero3d-copy { position: absolute; left: 0; top: 45%; transform: translateY(-50%); width: 600px; max-width: 100%; margin: 0; padding: 0; pointer-events: auto; }
+    .hero3d-eyebrow { font-size: 13.5px; letter-spacing: 0.15em; gap: 11px; }
+    .hero3d-eyebrow::before { width: 22px; }
+    .hero3d-title { margin-top: 16px; font-size: clamp(60px, 6.1vw, 92px); line-height: 1.04; text-shadow: 0 8px 34px rgba(0,0,0,.45); }
+    .hero3d-sub { margin-top: 20px; max-width: 450px; font-size: 16.5px; line-height: 1.68; }
+    .hero3d-cta { margin-top: 28px; padding: 15px 25px; font-size: 15px; }
+    .hero3d-prompt { position: absolute; left: 0; bottom: 44px; width: auto; max-width: 440px; margin: 0; padding: 0; pointer-events: auto; }
+    .hp-kicker { font-size: 12.5px; }
+    .hp-q { margin-top: 7px; font-size: 34px; }
+    .hp-desc { margin-top: 9px; font-size: 13px; }
+    .hero3d-preview { position: absolute; right: 0; bottom: 37px; width: 252px; max-width: none; margin: 0; padding: 10px 13px 10px; pointer-events: auto; }
+    .hero3d-preview .pv-head { font-size: 12.5px; line-height: 15px; }
+    .hero3d-preview .pv-bar { margin-top: 7px; }
+    .hero3d-preview .pv-list { margin-top: 7px; }
+    .pv-list { display: grid; grid-template-columns: auto auto; justify-content: space-between; gap: 2px 10px; margin-top: 7px; padding: 0; overflow: visible; }
+    .pv-list li { flex: none; }
+    .pv-list button { display: inline-flex; width: 100%; gap: 5px; padding: 0; font-size: 11px; line-height: 1.45; font-weight: 500; color: rgba(208,223,240,.72); background: none; border: none; border-radius: 0; }
+    .pv-list button b { font-size: 9.5px; color: #6FA9E2; }
+    .pv-list button:hover { color: #FFFFFF; }
+    .pv-list li.active button { color: #FFFFFF; background: none; border: none; }
+    .pv-list li.active button b { color: #A9D3FF; }
+    /* Pins: full labels over the 3D model */
+    .pin { width: 5.6cqw; height: 5.6cqw; margin: -2.8cqw 0 0 -2.8cqw; }
+    .pin-ring { width: 3.5cqw; height: 3.5cqw; margin: -1.75cqw 0 0 -1.75cqw; }
+    .pin.active .pin-ring, .pin:hover .pin-ring, .pin:focus-visible .pin-ring { width: 4.7cqw; height: 4.7cqw; margin: -2.35cqw 0 0 -2.35cqw; border-width: 2px; }
+    .pin-ring::after { content: ''; position: absolute; inset: -1px; border-radius: 50%; border: 1.5px solid rgba(150,200,250,.6); opacity: 0; animation: pinSonar 6s linear infinite; animation-delay: calc(var(--i) * 1.2s); pointer-events: none; }
+    @keyframes pinSonar { 0% { transform: scale(1); opacity: .6; } 42% { transform: scale(2.7); opacity: 0; } 100% { transform: scale(2.7); opacity: 0; } }
+    .pin-tag { display: inline-flex; align-items: center; gap: 6px; position: absolute; top: 50%; transform: translateY(-50%); padding: 0.42cqw 0.66cqw; font-size: clamp(10.5px, 0.88cqw, 13.5px); font-weight: 600; letter-spacing: -0.01em; line-height: 1.25; color: rgba(226,239,252,.88); white-space: nowrap; background: rgba(8,19,36,.80); border: 1px solid rgba(124,170,222,.46); border-radius: 3px; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); box-shadow: 0 6px 18px rgba(0,0,0,.35); transition: background .2s, border-color .2s, color .2s, box-shadow .2s; }
+    .pin-tag em { font-style: normal; font-size: 0.82em; font-weight: 700; letter-spacing: 0.06em; color: #7FB8F0; }
+    .pin-tag::before { content: ''; position: absolute; top: 50%; width: 1.4cqw; height: 1px; background: linear-gradient(90deg, rgba(150,195,240,.15), rgba(150,195,240,.75)); }
+    .pin[data-side="right"] .pin-tag { left: 100%; margin-left: 0.7cqw; }
+    .pin[data-side="right"] .pin-tag::before { right: 100%; }
+    .pin[data-side="left"] .pin-tag { right: 100%; margin-right: 0.7cqw; }
+    .pin[data-side="left"] .pin-tag::before { left: 100%; background: linear-gradient(90deg, rgba(150,195,240,.75), rgba(150,195,240,.15)); }
+    .pin.active .pin-tag, .pin:hover .pin-tag, .pin:focus-visible .pin-tag { color: #FFFFFF; background: linear-gradient(135deg, rgba(46,92,148,.94), rgba(22,54,96,.94)); border-color: rgba(164,208,250,.92); box-shadow: 0 0 0 1px rgba(120,180,240,.22), 0 8px 24px rgba(20,60,115,.5); }
+    .pin.active .pin-tag em, .pin:hover .pin-tag em { color: #C6E3FF; }
+  }
+  @media (min-width: 1200px) and (max-width: 1279px) {
+    .hero3d-preview { bottom: 20px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .pin-ring::after { animation: none; }
+    .pin.active .pin-ring, .pin:hover .pin-ring { animation: none; }
+  }
 
   /* Photo cards */
   .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 18px; }
@@ -252,16 +345,9 @@
     .brand-name .sub { font-size: 12px; }
     .brand-en { font-size: 7.5px; margin-top: 3px; letter-spacing: 0.12em; }
     .container { padding: 0 16px; }
-    .hero { padding-top: 26px; }
-    .eyebrow { font-size: 9.5px; letter-spacing: 0.17em; gap: 8px; }
-    .eyebrow::before { width: 12px; }
-    .hero-row { flex-direction: column; align-items: flex-start; gap: 12px; margin-top: 12px; }
-    .hero-title { font-size: 34px; letter-spacing: -0.035em; line-height: 1.18; }
-    .hero-sub { width: auto; font-size: 13px; line-height: 1.7; padding-top: 0; }
-    .hero-sub br { display: none; }
-    .hero-figure { margin-top: 19px; }
-    .hero-img-wrap { aspect-ratio: 16 / 9.2; }
-    .hero-caption { font-size: 9.5px; margin-top: 6px; }
+    .hero3d { padding-bottom: 22px; }
+    .hero3d-copy { padding: 22px 16px 0; }
+    .hero3d-prompt { padding: 18px 16px 0; }
     .cards { grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 13px; }
     .card { height: 148px; }
     .card-body { padding: 11px 11px 11px; gap: 3px; }
@@ -338,64 +424,100 @@
   </header>
 
   <main class="main">
-    <!-- Hero -->
-    <section class="hero container">
-      <p class="eyebrow">DAERYUN ARCHITECTURE · HAJA RESEARCH</p>
-      <div class="hero-row">
-        <h1 class="hero-title">기준에서 시작하는 건축.</h1>
-        <p class="hero-sub">
-          하자진단·감정부터 옥상방수·인테리어 비교까지.<br> 도면과 현장 사이, 정확한 기준을 남깁니다.
-        </p>
-      </div>
-      <figure class="hero-figure">
-        <div class="hero-img-wrap">
-          <img src="/assets/hero.png" alt="밝은 자연광이 드는 노출 콘크리트와 유리로 된 건축 중정">
+    <!-- Hero 3D (대륜건축 전용) -->
+    <section class="hero3d" aria-label="대륜건축 진단 히어로">
+      <div class="hero3d-stage">
+        <video class="hero3d-video" autoplay muted loop playsinline preload="auto" poster="assets/hero-3d-poster.jpg" aria-hidden="true">
+          <source src="assets/hero-3d-loop.mp4" type="video/mp4">
+        </video>
+        <div class="hero3d-pins" role="group" aria-label="건축물 진단 5가지 핵심 부위">
+          <button type="button" class="pin active" style="--x:70.0%;--y:30.6%;--i:0" data-side="right" aria-pressed="true" aria-label="01 옥상방수 단면">
+            <span class="pin-ring"></span><span class="pin-tag"><em>01</em> 옥상방수 단면</span>
+          </button>
+          <button type="button" class="pin" style="--x:58.7%;--y:41.7%;--i:1" data-side="left" aria-pressed="false" aria-label="02 외벽 균열·줄눈">
+            <span class="pin-ring"></span><span class="pin-tag"><em>02</em> 외벽 균열·줄눈</span>
+          </button>
+          <button type="button" class="pin" style="--x:62.8%;--y:59.7%;--i:2" data-side="left" aria-pressed="false" aria-label="03 창호·코킹 누수">
+            <span class="pin-ring"></span><span class="pin-tag"><em>03</em> 창호·코킹 누수</span>
+          </button>
+          <button type="button" class="pin" style="--x:84.4%;--y:46.0%;--i:3" data-side="left" aria-pressed="false" aria-label="04 발코니 배수">
+            <span class="pin-ring"></span><span class="pin-tag"><em>04</em> 발코니 배수</span>
+          </button>
+          <button type="button" class="pin" style="--x:79.3%;--y:75.1%;--i:4" data-side="right" aria-pressed="false" aria-label="05 기초·마감">
+            <span class="pin-ring"></span><span class="pin-tag"><em>05</em> 기초·마감</span>
+          </button>
         </div>
-        <figcaption class="hero-caption">건축 이미지 예시</figcaption>
-      </figure>
+        <div class="hero3d-shade" aria-hidden="true"></div>
+      </div>
+      <div class="hero3d-inner">
+        <div class="hero3d-copy">
+          <p class="hero3d-eyebrow">건축사 · 법원감정인 · 대륜건축</p>
+          <h1 class="hero3d-title">대륜건축</h1>
+          <p class="hero3d-sub">하자진단·물리실사(TDD)·공사비감정·건축설계·리모델링 자문</p>
+          <a class="hero3d-cta" href="#photo">사진으로 판정받기 <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero3d-prompt">
+          <p class="hp-kicker">건축물 진단 · 5가지 핵심 부위</p>
+          <p class="hp-q">어디를 먼저 봐야 할까요?</p>
+          <p class="hp-desc">옥상방수 단면부터 외벽 균열·창호 누수·발코니 배수·기초 마감까지, 도면과 기준으로 확인합니다.</p>
+        </div>
+        <div class="hero3d-preview" id="heroPreview" aria-label="진단 부위 미리보기">
+          <div class="pv-head">진단 부위 미리보기</div>
+          <div class="pv-bar"><i id="pvBar"></i></div>
+          <ul class="pv-list">
+            <li class="active"><button type="button" data-pin="0"><b>01</b> 옥상방수 단면</button></li>
+            <li><button type="button" data-pin="1"><b>02</b> 외벽 균열·줄눈</button></li>
+            <li><button type="button" data-pin="2"><b>03</b> 창호·코킹 누수</button></li>
+            <li><button type="button" data-pin="3"><b>04</b> 발코니 배수</button></li>
+            <li><button type="button" data-pin="4"><b>05</b> 기초·마감</button></li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-      <!-- 4 photo cards -->
+    <!-- 4 photo cards -->
+    <section class="hero-cards container" aria-label="주요 콘텐츠 바로가기">
       <div class="cards">
-        <a class="card" href="#work">
-          <img src="/assets/card1.png" alt="도면과 실측 보고서, 노트북이 놓인 건축사무소 책상">
-          <span class="card-body">
-            <span class="card-sub">현장 실사 · 건설포렌식</span>
-            <span class="card-title-row">
-              <span class="card-title">하자진단 · 감정 · 자문</span>
-              <span class="card-arrow">↗</span>
-            </span>
+      <a class="card" href="#work">
+        <img src="/assets/card1.png" alt="도면과 실측 보고서, 노트북이 놓인 건축사무소 책상">
+        <span class="card-body">
+          <span class="card-sub">현장 실사 · 건설포렌식</span>
+          <span class="card-title-row">
+            <span class="card-title">하자진단 · 감정 · 자문</span>
+            <span class="card-arrow">↗</span>
           </span>
-        </a>
-        <a class="card" href="#work">
-          <img src="/assets/card2.png" alt="깔끔하게 마감된 밝은 모던 건축물의 옥상과 외벽 코너">
-          <span class="card-body">
-            <span class="card-sub">직접 실무 · 견적 검토</span>
-            <span class="card-title-row">
-              <span class="card-title">옥상방수 · 인테리어 비교</span>
-              <span class="card-arrow">↗</span>
-            </span>
+        </span>
+      </a>
+      <a class="card" href="#work">
+        <img src="/assets/card2.png" alt="깔끔하게 마감된 밝은 모던 건축물의 옥상과 외벽 코너">
+        <span class="card-body">
+          <span class="card-sub">직접 실무 · 견적 검토</span>
+          <span class="card-title-row">
+            <span class="card-title">옥상방수 · 인테리어 비교</span>
+            <span class="card-arrow">↗</span>
           </span>
-        </a>
-        <a class="card" href="#guides">
-          <img src="/assets/card3.png" alt="빛 드는 책상 위에 놓인 화이트와 네이비 건축 실무 가이드북">
-          <span class="card-body">
-            <span class="card-sub">계약 · 하자 · 체크리스트</span>
-            <span class="card-title-row">
-              <span class="card-title">실무 가이드 · 전자책</span>
-              <span class="card-arrow">↗</span>
-            </span>
+        </span>
+      </a>
+      <a class="card" href="#guides">
+        <img src="/assets/card3.png" alt="빛 드는 책상 위에 놓인 화이트와 네이비 건축 실무 가이드북">
+        <span class="card-body">
+          <span class="card-sub">계약 · 하자 · 체크리스트</span>
+          <span class="card-title-row">
+            <span class="card-title">실무 가이드 · 전자책</span>
+            <span class="card-arrow">↗</span>
           </span>
-        </a>
-        <a class="card" href="#photo">
-          <img src="/assets/card4.png" alt="밝은 실내 창호에 수평계와 레이저 측정기를 대고 점검하는 장면">
-          <span class="card-body">
-            <span class="card-sub">사진 올리고 판정받기</span>
-            <span class="card-title-row">
-              <span class="card-title">오픈카톡 사진 판정</span>
-              <span class="card-arrow">↗</span>
-            </span>
+        </span>
+      </a>
+      <a class="card" href="#photo">
+        <img src="/assets/card4.png" alt="밝은 실내 창호에 수평계와 레이저 측정기를 대고 점검하는 장면">
+        <span class="card-body">
+          <span class="card-sub">사진 올리고 판정받기</span>
+          <span class="card-title-row">
+            <span class="card-title">오픈카톡 사진 판정</span>
+            <span class="card-arrow">↗</span>
           </span>
-        </a>
+        </span>
+      </a>
       </div>
     </section>
 
@@ -693,6 +815,70 @@ document.getElementById('serviceGrid').innerHTML = SERVICES.map(function(s){
   }
   window.addEventListener('scroll', update, {passive:true});
   update();
+})();
+
+/* Hero 3D: 5개 진단 핀포인트 + 진단 부위 미리보기 카드 연동 */
+(function(){
+  var pins = Array.prototype.slice.call(document.querySelectorAll('.hero3d-pins .pin'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.hero3d-preview .pv-list li'));
+  var bar = document.getElementById('pvBar');
+  var hero = document.querySelector('.hero3d');
+  var card = document.getElementById('heroPreview');
+  if(!pins.length || !items.length) return;
+  var DUR = 2800, active = 0, elapsed = 0, last = performance.now();
+  var holdUntil = 0, paused = false, visible = true;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function centerChip(li){
+    var list = li.parentNode;
+    if(!list || list.scrollWidth <= list.clientWidth + 2) return;
+    var target = li.offsetLeft - (list.clientWidth - li.offsetWidth) / 2;
+    if(list.scrollTo){ list.scrollTo({left: Math.max(0, target), behavior: 'smooth'}); }
+    else { list.scrollLeft = Math.max(0, target); }
+  }
+  function setActive(i, byUser){
+    active = (i + pins.length) % pins.length;
+    pins.forEach(function(p, k){
+      p.classList.toggle('active', k === active);
+      p.setAttribute('aria-pressed', k === active ? 'true' : 'false');
+    });
+    items.forEach(function(li, k){ li.classList.toggle('active', k === active); });
+    elapsed = 0;
+    if(byUser){
+      holdUntil = performance.now() + 6000;
+      centerChip(items[active]);
+    }
+  }
+  pins.forEach(function(p, k){
+    p.addEventListener('mouseenter', function(){ setActive(k, false); });
+    p.addEventListener('focus', function(){ setActive(k, false); });
+    p.addEventListener('click', function(){ setActive(k, true); });
+  });
+  items.forEach(function(li, k){
+    var b = li.querySelector('button');
+    if(!b) return;
+    li.addEventListener('mouseenter', function(){ setActive(k, false); });
+    b.addEventListener('focus', function(){ setActive(k, false); });
+    b.addEventListener('click', function(ev){ ev.preventDefault(); setActive(k, true); });
+  });
+  if(card){
+    card.addEventListener('mouseenter', function(){ paused = true; });
+    card.addEventListener('mouseleave', function(){ paused = false; last = performance.now(); });
+  }
+  if(hero && 'IntersectionObserver' in window){
+    new IntersectionObserver(function(es){ visible = es[0].isIntersecting; }, {threshold: 0.12}).observe(hero);
+  }
+  function frame(now){
+    var dt = Math.min(80, now - last); last = now;
+    if(!paused && visible && !reduce && now >= holdUntil){
+      elapsed += dt;
+      if(elapsed >= DUR){ elapsed = 0; setActive(active + 1, false); }
+    }
+    if(bar) bar.style.width = Math.min(100, (elapsed / DUR) * 100) + '%';
+    requestAnimationFrame(frame);
+  }
+  setActive(0, false);
+  if(!reduce) requestAnimationFrame(frame);
 })();
 </script>
 </body>
