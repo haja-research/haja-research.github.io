@@ -275,8 +275,23 @@
   .consult .kicker { font-size: 10.5px; font-weight: 700; letter-spacing: 0.2em; color: var(--steel); }
   .consult h2 { font-size: 26px; font-weight: 800; color: var(--deep); letter-spacing: -0.03em; line-height: 1.3; margin-top: 8px; word-break: keep-all; }
   .consult p { font-size: 13.5px; line-height: 1.8; color: #4B5B6F; margin-top: 10px; max-width: 560px; word-break: keep-all; }
-  .consult .btn-steel { margin-top: 20px; }
+  .consult .consult-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 20px; }
+  .consult .consult-cta .btn-steel { margin-top: 0; }
   .consult img { width: 100%; height: auto; border: 1px solid var(--line); background: #fff; }
+
+  /* Kmong service (gig 1017095) */
+  .kmong { margin-top: 14px; background: #fff; border: 1px solid var(--line); border-top: 2px solid var(--steel); padding: 28px 30px 26px; }
+  .kmong-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; }
+  .kmong .kicker { font-size: 10.5px; font-weight: 700; letter-spacing: 0.2em; color: var(--steel); }
+  .kmong h3 { font-size: 21px; font-weight: 800; color: var(--deep); letter-spacing: -0.03em; line-height: 1.35; margin-top: 8px; word-break: keep-all; }
+  .kmong-desc { font-size: 13px; line-height: 1.78; color: #4B5B6F; margin-top: 8px; max-width: 620px; word-break: keep-all; }
+  .kmong-head .btn-steel { flex: 0 0 auto; white-space: nowrap; margin-top: 4px; }
+  .km-tiers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 20px; }
+  .km-tier { background: var(--offwhite); border: 1px solid var(--line); padding: 15px 16px 13px; display: flex; flex-direction: column; }
+  .km-name { font-size: 10.5px; font-weight: 700; letter-spacing: 0.18em; color: #94A3B8; }
+  .km-price { font-size: 20px; font-weight: 800; color: var(--deep); letter-spacing: -0.02em; margin-top: 4px; }
+  .km-tier p { font-size: 12.5px; line-height: 1.65; color: #4B5B6F; margin-top: 6px; flex: 1; word-break: keep-all; }
+  .km-meta { font-size: 11px; color: var(--grey); margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--line); }
 
   /* Footer */
   .site-footer { margin-top: 84px; background: var(--deep); color: rgba(255,255,255,0.7); padding: 46px 0 44px; }
@@ -379,6 +394,13 @@
     .consult { grid-template-columns: 1fr; padding: 24px 20px; gap: 20px; }
     .consult h2 { font-size: 21px; }
     .consult img { width: 160px; }
+    .consult .consult-cta { flex-direction: column; align-items: stretch; }
+    .consult .consult-cta a { justify-content: center; text-align: center; }
+    .kmong { padding: 22px 20px 20px; }
+    .kmong-head { flex-direction: column; gap: 14px; }
+    .kmong h3 { font-size: 18px; }
+    .kmong-head .btn-steel { width: 100%; justify-content: center; margin-top: 0; white-space: normal; }
+    .km-tiers { grid-template-columns: 1fr; gap: 8px; margin-top: 16px; }
     .footer-grid { grid-template-columns: 1fr; gap: 22px; }
     .bottom-in { padding: 0 14px; gap: 8px; }
     .bar-label, .bar-div { display: none; }
@@ -529,9 +551,43 @@
             <p class="kicker">PHOTO CHECK · 사진 판정</p>
             <h2>오픈카톡방에 하자 사진 올리고, 판정받기</h2>
             <p>전세·입주·인테리어·위반건축물·하자까지, 오픈카톡방에 하자 사진을 올려 주시면 영업 전화 없이 기준에 해당하는지 판정부터 알려드립니다.</p>
-            <a class="btn-steel" href="https://open.kakao.com/o/sQMpe72i" target="_blank" rel="noopener">오픈카톡방에 하자 사진 올리고, 판정받기 <span>→</span></a>
+            <div class="consult-cta">
+              <a class="btn-steel" href="https://open.kakao.com/o/sQMpe72i" target="_blank" rel="noopener">오픈카톡방에 하자 사진 올리고, 판정받기 <span>→</span></a>
+              <a class="btn-line-s" href="https://kmong.com/gig/1017095" target="_blank" rel="noopener">크몽 안전결제로 바로 의뢰 (39,000원~) <span>↗</span></a>
+            </div>
           </div>
           <img src="/assets/openchat-qr.png" alt="오픈카톡방에 하자 사진 올리고 판정받는 QR 코드" loading="lazy" width="190" height="190">
+        </div>
+
+        <div class="kmong" aria-label="크몽 실무 검토 서비스">
+          <div class="kmong-head">
+            <div>
+              <p class="kicker">KMONG · 실무 검토 서비스</p>
+              <h3>건축사·법원감정인 하자·옥상방수·입주점검 사진·견적 검토</h3>
+              <p class="kmong-desc">하자 사진 1~5장과 견적서를 보내면 법령·현장 기준으로 검토해 1차 하자판정 의견, 견적서에서 빠진 공정과 추가금 위험 항목, 시공사·임대인에게 요청할 체크 문구를 정리해 드립니다. 크몽 안전결제로 주문부터 진행까지 이어집니다.</p>
+            </div>
+            <a class="btn-steel" href="https://kmong.com/gig/1017095" target="_blank" rel="noopener">크몽에서 바로 의뢰하기 (39,000원~) <span>↗</span></a>
+          </div>
+          <div class="km-tiers">
+            <div class="km-tier">
+              <div class="km-name">STANDARD</div>
+              <div class="km-price">39,000원</div>
+              <p>사진 1~5장 1차 하자판정 의견 (하자·유지관리·미관 구분)</p>
+              <div class="km-meta">작업일 2일 · 수정 1회</div>
+            </div>
+            <div class="km-tier">
+              <div class="km-name">DELUXE</div>
+              <div class="km-price">79,000원</div>
+              <p>옥상방수·인테리어 견적서 비교 검토 1건 (빠진 공정·추가금 위험 항목)</p>
+              <div class="km-meta">작업일 3일 · 수정 1회</div>
+            </div>
+            <div class="km-tier">
+              <div class="km-name">PREMIUM</div>
+              <div class="km-price">149,000원</div>
+              <p>입주 사전점검 사진 묶음 + 보수 우선순위 리포트</p>
+              <div class="km-meta">작업일 5일 · 수정 2회</div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -587,6 +643,7 @@
         <div class="svc-grid" id="serviceGrid"></div>
         <div class="svc-cta">
           <a class="btn-steel" href="#photo">오픈카톡방에 하자 사진 올리고, 판정받기 <span>→</span></a>
+          <a class="btn-line-s" href="https://kmong.com/gig/1017095" target="_blank" rel="noopener">크몽 사진·견적 검토 (39,000원~) ↗</a>
           <a class="btn-line-s" href="https://kmong.com/enterprise" target="_blank" rel="noopener">크몽 엔터프라이즈 ↗</a>
         </div>
       </div>
@@ -713,6 +770,7 @@
       <div class="footer-links">
         <a href="/">하자기준연구소</a>
         <a href="https://open.kakao.com/o/sQMpe72i" target="_blank" rel="noopener">오픈카톡 사진 판정</a>
+        <a href="https://kmong.com/gig/1017095" target="_blank" rel="noopener">크몽 사진·견적 검토</a>
         <a href="https://kmong.com/enterprise" target="_blank" rel="noopener">크몽 엔터프라이즈</a>
         <a href="https://kmong.com/@하자기준연구소" target="_blank" rel="noopener">크몽</a>
         <a href="https://litt.ly/haja_research" target="_blank" rel="noopener">리틀리</a>
