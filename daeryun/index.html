@@ -216,9 +216,10 @@
   /* Sections */
   .section { padding: 78px 0 0; }
   .sec-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; border-top: 1px solid var(--line); padding-top: 34px; margin-bottom: 26px; }
-  .sec-head .kicker { font-size: 11px; font-weight: 600; letter-spacing: 0.22em; color: var(--grey); display: flex; align-items: center; gap: 10px; }
-  .sec-head .kicker::before { content: ''; width: 18px; height: 1.5px; background: var(--steel); display: inline-block; }
-  .sec-head h2 { font-size: 32px; font-weight: 800; color: var(--deep); letter-spacing: -0.03em; line-height: 1.25; margin-top: 10px; }
+  .sec-head .kicker { font-size: 11px; font-weight: 800; letter-spacing: 0.22em; color: #3B82F6; display: flex; align-items: center; gap: 10px; }
+  .sec-head .kicker::before { content: ''; width: 18px; height: 2px; background: #3B82F6; display: inline-block; }
+  .sec-head h2 { position: relative; display: inline-block; font-size: 32px; font-weight: 800; color: var(--deep); letter-spacing: -0.03em; line-height: 1.25; margin-top: 10px; padding-bottom: 12px; }
+  .sec-head h2::after { content: ''; position: absolute; left: 0; bottom: 0; width: 56px; height: 4px; background: linear-gradient(90deg, #3B82F6 0%, #60A5FA 100%); border-radius: 2px; }
   .sec-lead { flex: 0 0 320px; font-size: 13.5px; line-height: 1.75; color: var(--grey); letter-spacing: -0.012em; word-break: keep-all; }
 
   /* Services */
@@ -276,6 +277,7 @@
   .consult { background: #fff; border: 1px solid var(--line); border-top: 2px solid var(--steel); padding: 34px 34px; display: grid; grid-template-columns: 1fr 190px; gap: 32px; align-items: center; }
   .consult .kicker { font-size: 10.5px; font-weight: 700; letter-spacing: 0.2em; color: var(--steel); }
   .consult h2 { font-size: 26px; font-weight: 800; color: var(--deep); letter-spacing: -0.03em; line-height: 1.3; margin-top: 8px; word-break: keep-all; }
+  .consult h2 .free-hl { white-space: nowrap; color: #3B82F6; font-weight: 800; }
   .consult p { font-size: 13.5px; line-height: 1.8; color: #4B5B6F; margin-top: 10px; max-width: 560px; word-break: keep-all; }
   .consult .consult-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 20px; }
   .consult .consult-cta .btn-steel { margin-top: 0; }
@@ -340,23 +342,25 @@
 
   /* Psychology conversion: reverse hook band (Hero 바로 아래) */
   .hook-band { position: relative; background: #0F1B2D; color: #FFFFFF; border-bottom: 1px solid rgba(255,255,255,.08); }
-  .hook-band::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: linear-gradient(90deg, #1E4068 0%, #6B84A3 46%, #DCE6F0 100%); }
+  .hook-band::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 4px; background: linear-gradient(90deg, #1E4068 0%, #3B82F6 46%, #60A5FA 80%, #93C5FD 100%); }
   .hook-in { max-width: 1000px; margin: 0 auto; padding: 26px 16px; display: flex; align-items: center; gap: 32px; }
   @media (min-width: 1040px) { .hook-in { padding: 28px 0; } }
   .hook-main { flex: 1 1 auto; min-width: 0; display: flex; align-items: flex-start; gap: 22px; }
-  .hook-eyebrow { flex: 0 0 auto; margin-top: 5px; padding: 6px 10px; font-size: 10.5px; font-weight: 700; letter-spacing: 0.18em; color: #DCE6F0; border: 1px solid rgba(220,230,240,.32); border-radius: 2px; white-space: nowrap; }
-  .hook-title { font-size: 22px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.3; color: #FFFFFF; word-break: keep-all; }
-  .hook-title span { color: #A9C0DA; }
-  .hook-sub { margin-top: 6px; font-size: 13px; font-weight: 500; line-height: 1.65; letter-spacing: -0.012em; color: rgba(255,255,255,.74); word-break: keep-all; }
-  .hook-cut { flex: 0 0 360px; padding-left: 24px; border-left: 1px solid rgba(220,230,240,.22); }
-  .hook-cut-main { font-size: 14px; font-weight: 700; line-height: 1.55; letter-spacing: -0.015em; color: #FFFFFF; word-break: keep-all; }
-  .hook-cut-main span { color: #A9C0DA; }
-  .hook-cut-warn { margin-top: 6px; font-size: 12.5px; font-weight: 500; line-height: 1.6; letter-spacing: -0.01em; color: #9FB6D1; word-break: keep-all; }
-  .hook-free { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 3px; margin-top: 14px; padding: 11px 16px 11px; color: #0F1B2D; background: #FFFFFF; border: 1px solid #FFFFFF; border-radius: 4px; box-shadow: 0 10px 24px rgba(0,0,0,.24); transition: background .2s, border-color .2s; }
-  .hook-free b { display: block; font-size: 14px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35; color: #0F1B2D; }
-  .hook-free b i { font-style: normal; margin-left: 3px; }
+  .hook-eyebrow { flex: 0 0 auto; margin-top: 5px; padding: 6px 10px; font-size: 10.5px; font-weight: 800; letter-spacing: 0.18em; color: #FFFFFF; background: rgba(96,165,250,.18); border: 1px solid #60A5FA; border-radius: 2px; white-space: nowrap; }
+  .hook-title { font-size: 24px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.45; color: #DCE6F2; word-break: keep-all; }
+  .hook-title span { color: #FFFFFF; font-weight: 800; padding: 0 3px; background: linear-gradient(180deg, rgba(96,165,250,0) 0, rgba(96,165,250,0) 56%, rgba(96,165,250,.42) 56%, rgba(96,165,250,.42) calc(100% - 4px), #60A5FA calc(100% - 4px), #60A5FA 100%); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  .hook-sub { margin-top: 6px; font-size: 13.5px; font-weight: 500; line-height: 1.65; letter-spacing: -0.012em; color: rgba(255,255,255,.86); word-break: keep-all; }
+  .hook-cut { flex: 0 0 380px; padding-left: 24px; border-left: 1px solid rgba(220,230,240,.22); }
+  .hook-cut-main { font-size: 13.5px; font-weight: 600; line-height: 1.55; letter-spacing: -0.015em; color: #DCE6F2; word-break: keep-all; }
+  .hook-cut-main span { display: block; margin-top: 2px; width: fit-content; max-width: 100%; padding: 0 3px; font-size: 19px; font-weight: 800; line-height: 1.45; letter-spacing: -0.025em; color: #FFFFFF; background: linear-gradient(180deg, rgba(96,165,250,0) 0, rgba(96,165,250,0) 58%, rgba(96,165,250,.40) 58%, rgba(96,165,250,.40) calc(100% - 3px), #60A5FA calc(100% - 3px), #60A5FA 100%); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  .hook-cut-warn { margin-top: 10px; padding: 9px 12px 9px 11px; font-size: 13px; font-weight: 600; line-height: 1.55; letter-spacing: -0.01em; color: #F1F5F9; background: rgba(96,165,250,.12); border-left: 3px solid #60A5FA; border-radius: 0 3px 3px 0; word-break: keep-all; }
+  .hook-cut-warn strong { color: #FFFFFF; font-weight: 800; }
+  .hook-free { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 3px; margin-top: 14px; padding: 12px 18px 12px; color: #0F1B2D; background: #FFFFFF; border: 1px solid #FFFFFF; border-radius: 4px; box-shadow: 0 14px 30px rgba(0,0,0,.36), 0 0 0 3px rgba(96,165,250,.30); transition: background .2s, border-color .2s, box-shadow .2s; }
+  .hook-free b { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; font-size: 15.5px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35; color: #0F1B2D; }
+  .hook-free .hook-pill { display: inline-block; padding: 2px 10px 3px; font-style: normal; font-size: 14.5px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.25; color: #FFFFFF; background: #0F1B2D; border-radius: 999px; }
+  .hook-free b i { font-style: normal; margin-left: 2px; font-weight: 800; color: #3B82F6; }
   .hook-free span { display: block; font-size: 12px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.5; color: #1E4068; }
-  .hook-free:hover { background: #DCE6F0; border-color: #DCE6F0; }
+  .hook-free:hover { background: #DCE6F0; border-color: #DCE6F0; box-shadow: 0 14px 30px rgba(0,0,0,.36), 0 0 0 3px rgba(96,165,250,.45); }
 
   /* Psychology conversion: 3-way self split cards */
   .split-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
@@ -373,24 +377,25 @@
   .split-btn-kmong:hover { background: var(--steel); border-color: var(--steel); }
   .split-btn-blog { color: var(--deep); background: #fff; border: 1px solid #CBD5E1; }
   .split-btn-blog:hover { color: var(--steel); border-color: var(--steel); }
+  .kw-pill { display: inline-block; padding: 1px 8px 2px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.3; color: #0F1B2D; background: #FFFFFF; border-radius: 999px; }
 
   /* Psychology conversion: principles (자격 3종 아래) */
-  .principles { margin-top: 24px; background: var(--offwhite); border: 1px solid var(--line); border-top: 2px solid #0F1B2D; padding: 20px 24px 6px; }
-  .principles-kicker { font-size: 10.5px; font-weight: 700; letter-spacing: 0.2em; color: var(--steel); }
-  .principle-list { list-style: none; margin-top: 10px; }
-  .principle { display: grid; grid-template-columns: 44px 190px 1fr; align-items: baseline; gap: 12px; padding: 14px 0; border-top: 1px solid var(--line); }
+  .principles { margin-top: 24px; background: var(--offwhite); border: 1px solid var(--line); border-top: 3px solid #0F1B2D; padding: 20px 24px 6px; }
+  .principles-kicker { font-size: 11px; font-weight: 800; letter-spacing: 0.2em; color: #3B82F6; }
+  .principle-list { list-style: none; margin-top: 12px; }
+  .principle { display: grid; grid-template-columns: 44px 200px 1fr; align-items: center; gap: 12px; padding: 14px 0; border-top: 1px solid var(--line); }
   .principle:first-child { border-top: none; }
-  .p-no { font-size: 12px; font-weight: 800; letter-spacing: 0.08em; color: var(--steel); }
-  .p-title { font-size: 15px; font-weight: 700; color: var(--deep); letter-spacing: -0.02em; word-break: keep-all; }
-  .p-desc { font-size: 13px; line-height: 1.65; color: #4B5B6F; letter-spacing: -0.01em; word-break: keep-all; }
+  .p-no { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 26px; font-size: 12px; font-weight: 800; letter-spacing: 0.04em; color: #FFFFFF; background: #0F1B2D; border-radius: 3px; }
+  .p-title { font-size: 16.5px; font-weight: 800; color: #0F1B2D; letter-spacing: -0.02em; word-break: keep-all; }
+  .p-desc { font-size: 13px; line-height: 1.65; color: #334155; letter-spacing: -0.01em; word-break: keep-all; }
 
   /* Psychology conversion: rebuttal FAQ */
   .faq-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
-  .faq-item { background: #fff; border: 1px solid var(--line); padding: 20px 22px 18px; }
-  .faq-q { display: flex; align-items: flex-start; gap: 9px; font-size: 15px; font-weight: 700; color: var(--deep); letter-spacing: -0.02em; line-height: 1.45; word-break: keep-all; }
-  .faq-q span { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; margin-top: -1px; font-size: 11px; font-weight: 800; color: #fff; background: #0F1B2D; border-radius: 50%; letter-spacing: 0; }
-  .faq-a { position: relative; margin-top: 10px; padding-left: 31px; font-size: 13.5px; line-height: 1.75; color: #4B5B6F; letter-spacing: -0.012em; word-break: keep-all; }
-  .faq-a::before { content: 'A'; position: absolute; left: 0; top: 0; display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; font-size: 11px; font-weight: 800; color: var(--steel); background: #EDF3F9; border-radius: 50%; }
+  .faq-item { background: #fff; border: 1px solid var(--line); border-top: 2px solid #0F1B2D; padding: 20px 22px 18px; }
+  .faq-q { display: flex; align-items: flex-start; gap: 10px; font-size: 15.5px; font-weight: 800; color: #0F1B2D; letter-spacing: -0.02em; line-height: 1.45; word-break: keep-all; }
+  .faq-q span { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 26px; margin-top: -1px; font-size: 12px; font-weight: 800; color: #fff; background: #0F1B2D; border-radius: 4px; letter-spacing: 0; box-shadow: 0 2px 6px rgba(15,27,45,.22); }
+  .faq-a { position: relative; margin-top: 10px; padding-left: 38px; font-size: 13.5px; line-height: 1.75; color: #4B5B6F; letter-spacing: -0.012em; word-break: keep-all; }
+  .faq-a::before { content: 'A'; position: absolute; left: 0; top: 0; display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 26px; font-size: 12px; font-weight: 800; color: #1E4068; background: #E3ECF7; border-radius: 4px; }
 
   /* Psychology conversion: pre-consult quick pre-check filter (client-side only) */
   .pc-wrap { background: #fff; border: 1px solid var(--line); border-top: 2px solid #0F1B2D; padding: 28px 30px 26px; }
@@ -407,6 +412,10 @@
   .pc-opt input:checked + span { color: #FFFFFF; background: #1E4068; border-color: #1E4068; box-shadow: 0 6px 14px rgba(30,64,104,.18); }
   .pc-opt input:checked + span::before { content: '\2713'; margin-right: 6px; font-size: 11px; font-weight: 700; }
   .pc-opt input:focus-visible + span { outline: 2px solid #0F1B2D; outline-offset: 2px; }
+  .pc-opt-key span { color: #0F1B2D; font-weight: 800; background: #EFF6FF; border-color: #60A5FA; box-shadow: inset 0 0 0 1px #60A5FA, 0 4px 12px rgba(59,130,246,.14); }
+  .pc-opt-key:hover span { border-color: #3B82F6; color: #0F1B2D; }
+  .pc-opt-key input:checked + span { color: #FFFFFF; background: #1E4068; border-color: #1E4068; box-shadow: 0 6px 14px rgba(30,64,104,.24), 0 0 0 2px rgba(96,165,250,.55); }
+  .hl-mark { padding: 1px 3px; background: linear-gradient(180deg, rgba(96,165,250,0) 0, rgba(96,165,250,0) 50%, rgba(96,165,250,.34) 50%); color: #0F1B2D; font-weight: 800; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
   .pc-step.missing .pc-q::after { content: '선택 필요'; margin-left: 4px; padding: 2px 6px; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--steel); background: #EDF3F9; border-radius: 2px; }
   .pc-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; padding-top: 4px; }
   .pc-submit { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 13px 24px; font-family: inherit; font-size: 14px; font-weight: 700; letter-spacing: -0.01em; color: #FFFFFF; background: #0F1B2D; border: 1px solid #0F1B2D; border-radius: 4px; cursor: pointer; box-shadow: 0 8px 20px rgba(15,27,45,.16); transition: background .2s, border-color .2s; }
@@ -451,12 +460,14 @@
     .hook-in { gap: 12px; padding: 20px 16px 22px; }
     .hook-main { flex-direction: column; align-items: flex-start; gap: 10px; }
     .hook-eyebrow { margin-top: 0; }
-    .hook-title { font-size: 19px; }
+    .hook-title { font-size: 21px; }
     .hook-sub { font-size: 12.5px; }
     .hook-cut-main { font-size: 13px; }
-    .hook-cut-warn { font-size: 12px; }
-    .hook-free { margin-top: 12px; padding: 10px 13px; width: 100%; }
-    .hook-free b { font-size: 13.5px; }
+    .hook-cut-main span { font-size: 18px; }
+    .hook-cut-warn { font-size: 12.5px; }
+    .hook-free { margin-top: 12px; padding: 11px 14px; width: 100%; }
+    .hook-free b { font-size: 14.5px; }
+    .hook-free .hook-pill { font-size: 13.5px; padding: 2px 8px 3px; }
     .hook-free span { font-size: 11.5px; }
     .pc-wrap { padding: 20px 16px 18px; }
     .pc-form { gap: 18px; }
@@ -649,12 +660,12 @@
           <div class="hook-copy">
             <h2 class="hook-title">처음 오셨나요? <span>아직 결제하지 마세요.</span></h2>
             <p class="hook-sub">내 집 균열·누수가 진짜 하자인지, 견적이 적정한지 3분이면 기준이 보입니다.</p>
-            <a class="hook-free" href="https://open.kakao.com/o/sQMpe72i" target="_blank" rel="noopener"><b>하자 사진 5장까지 무료 판정 <i aria-hidden="true">→</i></b><span>현장 사진 5장만 올리시면 무료로 1차 판정해 드려요</span></a>
+            <a class="hook-free" href="https://open.kakao.com/o/sQMpe72i" target="_blank" rel="noopener"><b>하자 사진 <em class="hook-pill">5장까지 무료</em> 판정 <i aria-hidden="true">→</i></b><span>현장 사진 5장만 올리시면 무료로 1차 판정해 드려요</span></a>
           </div>
         </div>
         <div class="hook-cut">
           <p class="hook-cut-main">성급하게 문의하실 필요 없습니다. <span>적어도 3분은 둘러보세요.</span></p>
-          <p class="hook-cut-warn">죄송하지만, 근거 없는 하자 주장은 회신되지 않을 수 있습니다.</p>
+          <p class="hook-cut-warn">죄송하지만, <strong>근거 없는 하자 주장은 회신되지 않을 수 있습니다.</strong></p>
         </div>
       </div>
     </section>
@@ -717,12 +728,12 @@
         <article class="split-card">
           <h3 class="split-name"><span class="split-badge" aria-hidden="true">①</span>입주·사전점검</h3>
           <p class="split-q">“시공사에서 정상이라는데 맞을까요?”</p>
-          <a class="split-btn split-btn-kakao" href="https://open.kakao.com/o/sQMpe72i" target="_blank" rel="noopener">오픈카톡 5장까지 무료 판정 <span aria-hidden="true">→</span></a>
+          <a class="split-btn split-btn-kakao" href="https://open.kakao.com/o/sQMpe72i" target="_blank" rel="noopener">오픈카톡 <strong class="kw-pill">5장까지 무료</strong> 판정 <span aria-hidden="true">→</span></a>
         </article>
         <article class="split-card">
           <h3 class="split-name"><span class="split-badge" aria-hidden="true">②</span>옥상방수·인테리어 견적</h3>
           <p class="split-q">“이 견적서, 바가지 아닐까요?”</p>
-          <a class="split-btn split-btn-kmong" href="https://kmong.com/gig/1017095" target="_blank" rel="noopener">크몽 비교견적 요청 (39,000원) <span aria-hidden="true">↗</span></a>
+          <a class="split-btn split-btn-kmong" href="https://kmong.com/gig/1017095" target="_blank" rel="noopener">크몽 비교견적 요청 <strong class="kw-pill">39,000원</strong> <span aria-hidden="true">↗</span></a>
         </article>
         <article class="split-card">
           <h3 class="split-name"><span class="split-badge" aria-hidden="true">③</span>하자분쟁·감정 준비</h3>
@@ -740,7 +751,7 @@
             <p class="kicker">PRE-CHECK · 상담 전 사전 점검</p>
             <h2>상담 전 빠른 사전 점검</h2>
           </div>
-          <p class="sec-lead">세 가지만 고르시면 오픈카톡 무료 판정과 크몽 정식 검토 중 어디로 가실지 바로 안내해 드립니다. 하자 사진 5장까지는 무료로 1차 판정해 드리며, 고르신 내용은 외부로 전송되지 않습니다.</p>
+          <p class="sec-lead">세 가지만 고르시면 오픈카톡 무료 판정과 크몽 정식 검토 중 어디로 가실지 바로 안내해 드립니다. <mark class="hl-mark">하자 사진 5장까지는 무료로 1차 판정</mark>해 드리며, 고르신 내용은 외부로 전송되지 않습니다.</p>
         </div>
         <div class="pc-wrap">
           <form class="pc-form" id="pcForm" novalidate>
@@ -756,7 +767,7 @@
             <fieldset class="pc-step" data-step="type">
               <legend class="pc-q"><span class="pc-no">02</span>어떤 유형인가요?</legend>
               <div class="pc-opts">
-                <label class="pc-opt"><input type="radio" name="type" value="하자진단"><span>하자진단</span></label>
+                <label class="pc-opt pc-opt-key"><input type="radio" name="type" value="하자진단"><span>하자진단</span></label>
                 <label class="pc-opt"><input type="radio" name="type" value="입주·사전점검"><span>입주·사전점검</span></label>
                 <label class="pc-opt"><input type="radio" name="type" value="옥상방수·인테리어 견적"><span>옥상방수·인테리어 견적</span></label>
                 <label class="pc-opt"><input type="radio" name="type" value="분쟁·감정 검토"><span>분쟁·감정 검토</span></label>
@@ -801,7 +812,7 @@
         <div class="consult">
           <div>
             <p class="kicker">PHOTO CHECK · 사진 판정</p>
-            <h2>하자기준연구소 공식 오픈카톡방에 하자사진 올리고 판정받기 <span style="white-space:nowrap">(5장까지 무료)</span></h2>
+            <h2>하자기준연구소 공식 오픈카톡방에 하자사진 올리고 판정받기 <span class="free-hl">(5장까지 무료)</span></h2>
             <p>전세·입주·인테리어·위반건축물·하자까지, 오픈카톡방에 하자 사진을 올려 주시면 영업 전화 없이 기준에 해당하는지 판정부터 알려드립니다.</p>
             <div class="consult-cta">
               <a class="btn-steel" href="https://open.kakao.com/o/sQMpe72i" target="_blank" rel="noopener">하자기준연구소 공식 오픈카톡방에 하자사진 올리고 판정받기 (5장까지 무료) <span>→</span></a>
@@ -958,19 +969,19 @@
         </div>
         <div class="faq-grid">
           <article class="faq-item">
-            <p class="faq-q"><span>Q</span>상담만 하면 결제해야 하나요?</p>
+            <p class="faq-q"><span>Q.</span>상담만 하면 결제해야 하나요?</p>
             <p class="faq-a">아니요, 사진 5장 1차 의견은 무료이고 필요하실 때만 크몽으로 의뢰하시면 됩니다.</p>
           </article>
           <article class="faq-item">
-            <p class="faq-q"><span>Q</span>사진 몇 장만 보내도 봐주시나요?</p>
+            <p class="faq-q"><span>Q.</span>사진 몇 장만 보내도 봐주시나요?</p>
             <p class="faq-a">네, 원경·근경·기준물(자/동전)만 있으면 1차 방향 잡아 드립니다.</p>
           </article>
           <article class="faq-item">
-            <p class="faq-q"><span>Q</span>작은 균열·곰팡이도 문의 되나요?</p>
+            <p class="faq-q"><span>Q.</span>작은 균열·곰팡이도 문의 되나요?</p>
             <p class="faq-a">네, 초기에 하자·결로·유지관리부터 가르셔야 비용이 덜 듭니다.</p>
           </article>
           <article class="faq-item">
-            <p class="faq-q"><span>Q</span>비합리적인 소송도 부추기나요?</p>
+            <p class="faq-q"><span>Q.</span>비합리적인 소송도 부추기나요?</p>
             <p class="faq-a">아니요, 실익이 없으면 하지 마시라고 먼저 말씀드립니다.</p>
           </article>
         </div>
