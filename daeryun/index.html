@@ -338,8 +338,72 @@
   .bar-right a:hover { color: #fff; }
   .bar-right a .ext { margin-left: 4px; font-size: 10px; opacity: 0.8; }
 
+  /* Psychology conversion: reverse hook band (Hero 바로 아래) */
+  .hook-band { position: relative; background: #0F1B2D; color: #FFFFFF; border-bottom: 1px solid rgba(255,255,255,.08); }
+  .hook-band::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: linear-gradient(90deg, #1E4068 0%, #6B84A3 46%, #DCE6F0 100%); }
+  .hook-in { max-width: 1000px; margin: 0 auto; padding: 26px 16px; display: flex; align-items: center; gap: 24px; }
+  @media (min-width: 1040px) { .hook-in { padding: 28px 0; } }
+  .hook-eyebrow { flex: 0 0 auto; padding: 6px 10px; font-size: 10.5px; font-weight: 700; letter-spacing: 0.18em; color: #DCE6F0; border: 1px solid rgba(220,230,240,.32); border-radius: 2px; white-space: nowrap; }
+  .hook-title { font-size: 22px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.3; color: #FFFFFF; word-break: keep-all; }
+  .hook-title span { color: #A9C0DA; }
+  .hook-sub { margin-top: 6px; font-size: 13px; font-weight: 500; line-height: 1.65; letter-spacing: -0.012em; color: rgba(255,255,255,.74); word-break: keep-all; }
+
+  /* Psychology conversion: 3-way self split cards */
+  .split-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .split-card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-top: 2px solid var(--steel); padding: 24px 22px 20px; }
+  .split-card:nth-child(2) { border-top-color: #0F1B2D; }
+  .split-card:nth-child(3) { border-top-color: #94A3B8; }
+  .split-name { display: flex; align-items: center; gap: 9px; font-size: 19px; font-weight: 800; color: var(--deep); letter-spacing: -0.02em; line-height: 1.35; word-break: keep-all; }
+  .split-badge { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 25px; height: 25px; font-size: 13.5px; font-weight: 700; color: var(--deep); background: var(--offwhite); border: 1px solid var(--line); border-radius: 50%; letter-spacing: 0; }
+  .split-q { font-size: 14px; font-weight: 600; line-height: 1.65; color: var(--steel); letter-spacing: -0.012em; margin-top: 12px; flex: 1; word-break: keep-all; }
+  .split-btn { display: flex; align-items: center; justify-content: center; gap: 7px; width: 100%; margin-top: 20px; padding: 11px 12px; font-size: 13px; font-weight: 700; line-height: 1.45; letter-spacing: -0.01em; text-align: center; word-break: keep-all; transition: background .2s, border-color .2s, color .2s; }
+  .split-btn-kakao { color: #fff; background: var(--steel); border: 1px solid var(--steel); }
+  .split-btn-kakao:hover { background: var(--deep); border-color: var(--deep); }
+  .split-btn-kmong { color: #fff; background: #0F1B2D; border: 1px solid #0F1B2D; }
+  .split-btn-kmong:hover { background: var(--steel); border-color: var(--steel); }
+  .split-btn-blog { color: var(--deep); background: #fff; border: 1px solid #CBD5E1; }
+  .split-btn-blog:hover { color: var(--steel); border-color: var(--steel); }
+
+  /* Psychology conversion: principles (자격 3종 아래) */
+  .principles { margin-top: 24px; background: var(--offwhite); border: 1px solid var(--line); border-top: 2px solid #0F1B2D; padding: 20px 24px 6px; }
+  .principles-kicker { font-size: 10.5px; font-weight: 700; letter-spacing: 0.2em; color: var(--steel); }
+  .principle-list { list-style: none; margin-top: 10px; }
+  .principle { display: grid; grid-template-columns: 44px 190px 1fr; align-items: baseline; gap: 12px; padding: 14px 0; border-top: 1px solid var(--line); }
+  .principle:first-child { border-top: none; }
+  .p-no { font-size: 12px; font-weight: 800; letter-spacing: 0.08em; color: var(--steel); }
+  .p-title { font-size: 15px; font-weight: 700; color: var(--deep); letter-spacing: -0.02em; word-break: keep-all; }
+  .p-desc { font-size: 13px; line-height: 1.65; color: #4B5B6F; letter-spacing: -0.01em; word-break: keep-all; }
+
+  /* Psychology conversion: rebuttal FAQ */
+  .faq-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .faq-item { background: #fff; border: 1px solid var(--line); padding: 20px 22px 18px; }
+  .faq-q { display: flex; align-items: flex-start; gap: 9px; font-size: 15px; font-weight: 700; color: var(--deep); letter-spacing: -0.02em; line-height: 1.45; word-break: keep-all; }
+  .faq-q span { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; margin-top: -1px; font-size: 11px; font-weight: 800; color: #fff; background: #0F1B2D; border-radius: 50%; letter-spacing: 0; }
+  .faq-a { position: relative; margin-top: 10px; padding-left: 31px; font-size: 13.5px; line-height: 1.75; color: #4B5B6F; letter-spacing: -0.012em; word-break: keep-all; }
+  .faq-a::before { content: 'A'; position: absolute; left: 0; top: 0; display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; font-size: 11px; font-weight: 800; color: var(--steel); background: #EDF3F9; border-radius: 50%; }
+
   /* Responsive */
   @media (min-width: 1400px) { .quick { display: block; } }
+  @media (max-width: 900px) {
+    .split-grid { grid-template-columns: 1fr; }
+    .split-q { flex: none; }
+    .split-btn { margin-top: 16px; }
+    .faq-grid { grid-template-columns: 1fr; }
+    .principle { grid-template-columns: 34px 1fr; gap: 2px 10px; }
+    .p-desc { grid-column: 2; }
+  }
+  @media (max-width: 760px) {
+    .hook-in { flex-direction: column; align-items: flex-start; gap: 10px; padding: 20px 16px 22px; }
+    .hook-title { font-size: 19px; }
+    .hook-sub { font-size: 12.5px; }
+    .split-card { padding: 20px 18px 18px; }
+    .split-name { font-size: 17px; }
+    .principles { padding: 18px 16px 4px; }
+    .principle { padding: 12px 0; }
+    .faq-item { padding: 18px 16px 16px; }
+    .faq-q { font-size: 14.5px; }
+    .faq-a { font-size: 13px; }
+  }
   @media (max-width: 1024px) { .nav { display: none; } .menu-btn { display: inline-flex; } }
   @media (max-width: 900px) {
     .sec-head { flex-direction: column; align-items: flex-start; gap: 10px; }
@@ -504,6 +568,17 @@
       </div>
     </section>
 
+    <!-- Reverse hook band (이상한마케팅: 역발상 훅) -->
+    <section class="hook-band" aria-label="먼저 기준부터 확인하세요">
+      <div class="hook-in">
+        <p class="hook-eyebrow">WAIT · 잠깐</p>
+        <div class="hook-copy">
+          <h2 class="hook-title">처음 오셨나요? <span>아직 결제하지 마세요.</span></h2>
+          <p class="hook-sub">내 집 균열·누수가 진짜 하자인지, 견적이 적정한지 3분이면 기준이 보입니다.</p>
+        </div>
+      </div>
+    </section>
+
     <!-- 4 photo cards -->
     <section class="hero-cards container" aria-label="주요 콘텐츠 바로가기">
       <div class="cards">
@@ -547,6 +622,33 @@
           </span>
         </span>
       </a>
+      </div>
+    </section>
+
+    <!-- 3-way self split cards (이상한마케팅: 고객 분리) -->
+    <section class="section container" id="split" aria-label="상황별 먼저 볼 기준">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">SELF CHECK · 내 상황은</p>
+          <h2>지금 내 상황에 맞는 기준부터</h2>
+        </div>
+      </div>
+      <div class="split-grid">
+        <article class="split-card">
+          <h3 class="split-name"><span class="split-badge" aria-hidden="true">①</span>입주·사전점검</h3>
+          <p class="split-q">“시공사에서 정상이라는데 맞을까요?”</p>
+          <a class="split-btn split-btn-kakao" href="https://open.kakao.com/o/sQMpe72i" target="_blank" rel="noopener">오픈카톡 5장 무료 판정 <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="split-card">
+          <h3 class="split-name"><span class="split-badge" aria-hidden="true">②</span>옥상방수·인테리어 견적</h3>
+          <p class="split-q">“이 견적서, 바가지 아닐까요?”</p>
+          <a class="split-btn split-btn-kmong" href="https://kmong.com/gig/1017095" target="_blank" rel="noopener">크몽 비교견적 요청 (39,000원) <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="split-card">
+          <h3 class="split-name"><span class="split-badge" aria-hidden="true">③</span>하자분쟁·감정 준비</h3>
+          <p class="split-q">“사진·증거를 어떻게 남겨야 할까요?”</p>
+          <a class="split-btn split-btn-blog" href="https://blog.naver.com/gna_leejk" target="_blank" rel="noopener">네이버 블로그 기준 보기 <span aria-hidden="true">↗</span></a>
+        </article>
       </div>
     </section>
 
@@ -687,6 +789,47 @@
           <div class="cred-item"><div class="kind">자격</div><h3>건축사</h3><p>국토교통부 · 2021.07</p></div>
           <div class="cred-item"><div class="kind">자격</div><h3>건축기사</h3><p>국토교통부 · 2012.12</p></div>
           <div class="cred-item"><div class="kind">선정</div><h3>2026년도 공사비등 감정인 선정</h3><p>법원 · 2026.01</p></div>
+        </div>
+
+        <!-- 대륜건축 원칙 3줄 -->
+        <div class="principles" aria-label="대륜건축 원칙">
+          <p class="principles-kicker">PRINCIPLES · 대륜건축 원칙</p>
+          <ol class="principle-list">
+            <li class="principle"><span class="p-no">01</span><strong class="p-title">과장 영업 없음</strong><span class="p-desc">먼저 전화 돌려 수주하지 않습니다.</span></li>
+            <li class="principle"><span class="p-no">02</span><strong class="p-title">근거 없는 단정 없음</strong><span class="p-desc">사진·도면·현장 기준이 없으면 결론 내지 않습니다.</span></li>
+            <li class="principle"><span class="p-no">03</span><strong class="p-title">무리한 공사·분쟁 말림</strong><span class="p-desc">실익 없는 시공·소송은 하지 마시라고 먼저 말씀드립니다.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rebuttal FAQ (이상한마케팅: 반박 FAQ) -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <p class="kicker">FAQ · 먼저 답해 드립니다</p>
+            <h2>상담 전에 많이 묻는 것들</h2>
+          </div>
+          <p class="sec-lead">결제를 재촉하지 않습니다. 궁금한 점부터 확인하고 필요할 때만 의뢰하세요.</p>
+        </div>
+        <div class="faq-grid">
+          <article class="faq-item">
+            <p class="faq-q"><span>Q</span>상담만 하면 결제해야 하나요?</p>
+            <p class="faq-a">아니요, 사진 5장 1차 의견은 무료이고 필요하실 때만 크몽으로 의뢰하시면 됩니다.</p>
+          </article>
+          <article class="faq-item">
+            <p class="faq-q"><span>Q</span>사진 몇 장만 보내도 봐주시나요?</p>
+            <p class="faq-a">네, 원경·근경·기준물(자/동전)만 있으면 1차 방향 잡아 드립니다.</p>
+          </article>
+          <article class="faq-item">
+            <p class="faq-q"><span>Q</span>작은 균열·곰팡이도 문의 되나요?</p>
+            <p class="faq-a">네, 초기에 하자·결로·유지관리부터 가르셔야 비용이 덜 듭니다.</p>
+          </article>
+          <article class="faq-item">
+            <p class="faq-q"><span>Q</span>비합리적인 소송도 부추기나요?</p>
+            <p class="faq-a">아니요, 실익이 없으면 하지 마시라고 먼저 말씀드립니다.</p>
+          </article>
         </div>
       </div>
     </section>
