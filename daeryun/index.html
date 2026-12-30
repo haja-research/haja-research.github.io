@@ -343,24 +343,37 @@
   /* Psychology conversion: reverse hook band (Hero 바로 아래) */
   .hook-band { position: relative; background: #0F1B2D; color: #FFFFFF; border-bottom: 1px solid rgba(255,255,255,.08); }
   .hook-band::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 4px; background: linear-gradient(90deg, #1E4068 0%, #3B82F6 46%, #60A5FA 80%, #93C5FD 100%); }
-  .hook-in { max-width: 1000px; margin: 0 auto; padding: 26px 16px; display: flex; align-items: center; gap: 32px; }
+  .hook-in { max-width: 1000px; margin: 0 auto; padding: 26px 16px; display: grid; grid-template-columns: minmax(0, 1fr) 380px; column-gap: 32px; row-gap: 18px; align-items: center; }
   @media (min-width: 1040px) { .hook-in { padding: 28px 0; } }
-  .hook-main { flex: 1 1 auto; min-width: 0; display: flex; align-items: flex-start; gap: 22px; }
+  .hook-main { grid-column: 1; grid-row: 1; min-width: 0; display: flex; align-items: flex-start; gap: 22px; }
   .hook-eyebrow { flex: 0 0 auto; margin-top: 5px; padding: 6px 10px; font-size: 10.5px; font-weight: 800; letter-spacing: 0.18em; color: #FFFFFF; background: rgba(96,165,250,.18); border: 1px solid #60A5FA; border-radius: 2px; white-space: nowrap; }
   .hook-title { font-size: 24px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.45; color: #DCE6F2; word-break: keep-all; }
   .hook-title span { color: #FFFFFF; font-weight: 800; padding: 0 3px; background: linear-gradient(180deg, rgba(96,165,250,0) 0, rgba(96,165,250,0) 56%, rgba(96,165,250,.42) 56%, rgba(96,165,250,.42) calc(100% - 4px), #60A5FA calc(100% - 4px), #60A5FA 100%); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
   .hook-sub { margin-top: 6px; font-size: 13.5px; font-weight: 500; line-height: 1.65; letter-spacing: -0.012em; color: rgba(255,255,255,.86); word-break: keep-all; }
-  .hook-cut { flex: 0 0 380px; padding-left: 24px; border-left: 1px solid rgba(220,230,240,.22); }
+  .hook-cut { grid-column: 2; grid-row: 1; padding-left: 24px; border-left: 1px solid rgba(220,230,240,.22); }
   .hook-cut-main { font-size: 13.5px; font-weight: 600; line-height: 1.55; letter-spacing: -0.015em; color: #DCE6F2; word-break: keep-all; }
   .hook-cut-main span { display: block; margin-top: 2px; width: fit-content; max-width: 100%; padding: 0 3px; font-size: 19px; font-weight: 800; line-height: 1.45; letter-spacing: -0.025em; color: #FFFFFF; background: linear-gradient(180deg, rgba(96,165,250,0) 0, rgba(96,165,250,0) 58%, rgba(96,165,250,.40) 58%, rgba(96,165,250,.40) calc(100% - 3px), #60A5FA calc(100% - 3px), #60A5FA 100%); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
   .hook-cut-warn { margin-top: 10px; padding: 9px 12px 9px 11px; font-size: 13px; font-weight: 600; line-height: 1.55; letter-spacing: -0.01em; color: #F1F5F9; background: rgba(96,165,250,.12); border-left: 3px solid #60A5FA; border-radius: 0 3px 3px 0; word-break: keep-all; }
   .hook-cut-warn strong { color: #FFFFFF; font-weight: 800; }
-  .hook-free { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 3px; margin-top: 14px; padding: 12px 18px 12px; color: #0F1B2D; background: #FFFFFF; border: 1px solid #FFFFFF; border-radius: 4px; box-shadow: 0 14px 30px rgba(0,0,0,.36), 0 0 0 3px rgba(96,165,250,.30); transition: background .2s, border-color .2s, box-shadow .2s; }
-  .hook-free b { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; font-size: 15.5px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35; color: #0F1B2D; }
-  .hook-free .hook-pill { display: inline-block; padding: 2px 10px 3px; font-style: normal; font-size: 14.5px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.25; color: #FFFFFF; background: #0F1B2D; border-radius: 999px; }
-  .hook-free b i { font-style: normal; margin-left: 2px; font-weight: 800; color: #3B82F6; }
-  .hook-free span { display: block; font-size: 12px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.5; color: #1E4068; }
+  /* Hook band: 무료 판정(화이트) ↔ 크몽 안전 결제(스틸 블루 라인) 비교 배너 2열 */
+  .hook-cta { grid-column: 1 / -1; grid-row: 2; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: stretch; }
+  .hook-free, .hook-kmong { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 4px; min-height: 80px; padding: 14px 20px; border-radius: 6px; transition: background .2s, border-color .2s, box-shadow .2s; }
+  .hook-free { color: #0F1B2D; background: #FFFFFF; border: 1px solid #FFFFFF; box-shadow: 0 14px 30px rgba(0,0,0,.36), 0 0 0 3px rgba(96,165,250,.30); }
+  .hook-kmong { color: #FFFFFF; background: linear-gradient(180deg, #1E4068 0%, #152E4D 100%); border: 1px solid #60A5FA; box-shadow: 0 14px 30px rgba(0,0,0,.36), 0 0 0 3px rgba(96,165,250,.16); }
+  .hook-free b, .hook-kmong b { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 7px; font-size: 16px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35; }
+  .hook-free b { color: #0F1B2D; }
+  .hook-kmong b { color: #FFFFFF; }
+  .hook-pill { display: inline-block; padding: 2px 10px 3px; font-style: normal; font-size: 14.5px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.25; border-radius: 999px; }
+  .hook-free .hook-pill { color: #FFFFFF; background: #0F1B2D; }
+  .hook-kmong .hook-pill { color: #0F1B2D; background: #60A5FA; }
+  .hook-free b i, .hook-kmong b i { font-style: normal; margin-left: 2px; font-weight: 800; }
+  .hook-free b i { color: #3B82F6; }
+  .hook-kmong b i { color: #93C5FD; }
+  .hook-free span, .hook-kmong span { display: block; font-size: 12px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.5; word-break: keep-all; }
+  .hook-free span { color: #1E4068; }
+  .hook-kmong span { color: #DCE6F2; }
   .hook-free:hover { background: #DCE6F0; border-color: #DCE6F0; box-shadow: 0 14px 30px rgba(0,0,0,.36), 0 0 0 3px rgba(96,165,250,.45); }
+  .hook-kmong:hover { background: linear-gradient(180deg, #27538A 0%, #1E4068 100%); border-color: #93C5FD; box-shadow: 0 14px 30px rgba(0,0,0,.36), 0 0 0 3px rgba(96,165,250,.36); }
 
   /* Psychology conversion: 3-way self split cards */
   .split-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
@@ -449,8 +462,10 @@
     .faq-grid { grid-template-columns: 1fr; }
     .principle { grid-template-columns: 34px 1fr; gap: 2px 10px; }
     .p-desc { grid-column: 2; }
-    .hook-in { flex-direction: column; align-items: flex-start; gap: 14px; }
-    .hook-cut { flex: none; width: 100%; padding-left: 0; padding-top: 12px; border-left: none; border-top: 1px solid rgba(220,230,240,.22); }
+    .hook-in { grid-template-columns: minmax(0, 1fr); align-items: start; gap: 14px; }
+    .hook-main { grid-column: 1; grid-row: 1; }
+    .hook-cta { grid-column: 1; grid-row: 2; }
+    .hook-cut { grid-column: 1; grid-row: 3; width: 100%; padding-left: 0; padding-top: 12px; border-left: none; border-top: 1px solid rgba(220,230,240,.22); }
     .pc-body { flex-direction: column; align-items: stretch; }
     .pc-route { flex: none; }
     .pc-opts, [data-step="docs"] .pc-opts { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -465,10 +480,11 @@
     .hook-cut-main { font-size: 13px; }
     .hook-cut-main span { font-size: 18px; }
     .hook-cut-warn { font-size: 12.5px; }
-    .hook-free { margin-top: 12px; padding: 11px 14px; width: 100%; }
-    .hook-free b { font-size: 14.5px; }
-    .hook-free .hook-pill { font-size: 13.5px; padding: 2px 8px 3px; }
-    .hook-free span { font-size: 11.5px; }
+    .hook-cta { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+    .hook-free, .hook-kmong { min-height: 0; padding: 12px 16px; }
+    .hook-free b, .hook-kmong b { font-size: 14.5px; }
+    .hook-pill { font-size: 13.5px; padding: 2px 9px 3px; }
+    .hook-free span, .hook-kmong span { font-size: 11.5px; }
     .pc-wrap { padding: 20px 16px 18px; }
     .pc-form { gap: 18px; }
     .pc-q { font-size: 14.5px; margin-bottom: 10px; }
@@ -652,7 +668,7 @@
       </div>
     </section>
 
-    <!-- Reverse hook band (역발상 훅 + 입구 컷 + 사진 5장까지 무료 판정 배지) -->
+    <!-- Reverse hook band (역발상 훅 + 입구 컷 + 무료 판정·크몽 안전 결제 비교 배너) -->
     <section class="hook-band" aria-label="먼저 기준부터 확인하세요">
       <div class="hook-in">
         <div class="hook-main">
@@ -660,12 +676,15 @@
           <div class="hook-copy">
             <h2 class="hook-title">처음 오셨나요? <span>아직 결제하지 마세요.</span></h2>
             <p class="hook-sub">내 집 균열·누수가 진짜 하자인지, 견적이 적정한지 3분이면 기준이 보입니다.</p>
-            <a class="hook-free" href="https://open.kakao.com/o/sQMpe72i" target="_blank" rel="noopener"><b>하자 사진 <em class="hook-pill">5장까지 무료</em> 판정 <i aria-hidden="true">→</i></b><span>현장 사진 5장만 올리시면 무료로 1차 판정해 드려요</span></a>
           </div>
         </div>
         <div class="hook-cut">
           <p class="hook-cut-main">성급하게 문의하실 필요 없습니다. <span>적어도 3분은 둘러보세요.</span></p>
           <p class="hook-cut-warn">죄송하지만, <strong>근거 없는 하자 주장은 회신되지 않을 수 있습니다.</strong></p>
+        </div>
+        <div class="hook-cta">
+          <a class="hook-free" href="https://open.kakao.com/o/sQMpe72i" target="_blank" rel="noopener"><b>하자 사진 <em class="hook-pill">5장까지 무료</em> 판정 <i aria-hidden="true">→</i></b><span>현장 사진 5장만 올리시면 무료로 1차 판정해 드려요</span></a>
+          <a class="hook-kmong" href="https://kmong.com/gig/1017095" target="_blank" rel="noopener"><b>크몽 안전 결제로 비교견적 <em class="hook-pill">39,000원~</em> <i aria-hidden="true">↗</i></b><span>견적서 비교·정식 검토 리포트가 필요할 때</span></a>
         </div>
       </div>
     </section>
