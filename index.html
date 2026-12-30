@@ -162,8 +162,9 @@
     .hero3d-eyebrow { font-size: 13.5px; letter-spacing: 0.15em; gap: 11px; }
     .hero3d-eyebrow::before { width: 22px; }
     .hero3d-title { margin-top: 16px; font-size: clamp(52px, 5.4vw, 80px); line-height: 1.04; text-shadow: none; }
-    .hero3d-sub { margin-top: 20px; max-width: 450px; font-size: 16.5px; line-height: 1.68; }
-    .hero3d-cta { margin-top: 28px; padding: 15px 25px; font-size: 15px; pointer-events: auto; }
+    .hero3d-sub { margin-top: 20px; max-width: 300px; font-size: 16.5px; line-height: 1.68; }
+    .hero3d-cta { display: inline-block; max-width: 440px; margin-top: 28px; padding: 15px 25px; font-size: 15px; pointer-events: auto; }
+    .hero3d-cta span { display: inline-block; }
     .hero3d-cta-row { margin-top: 28px; }
     .hero3d-cta-line { padding: 15px 24px; font-size: 15px; pointer-events: auto; }
     .hero3d-prompt { position: absolute; left: 0; bottom: 44px; width: auto; max-width: 440px; margin: 0; padding: 0; pointer-events: auto; }
@@ -198,6 +199,9 @@
     .pin.active .pin-tag em, .pin:hover .pin-tag em { color: #BFD8F5; }
   }
   @media (min-width: 1200px) and (max-width: 1279px) {
+    .hero3d-copy { top: 44%; }
+    .hero3d-sub { margin-top: 16px; }
+    .hero3d-cta-row { margin-top: 20px; }
     .hero3d-preview { bottom: 20px; }
   }
   @media (prefers-reduced-motion: reduce) {
