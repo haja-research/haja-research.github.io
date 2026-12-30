@@ -341,12 +341,22 @@
   /* Psychology conversion: reverse hook band (Hero 바로 아래) */
   .hook-band { position: relative; background: #0F1B2D; color: #FFFFFF; border-bottom: 1px solid rgba(255,255,255,.08); }
   .hook-band::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: linear-gradient(90deg, #1E4068 0%, #6B84A3 46%, #DCE6F0 100%); }
-  .hook-in { max-width: 1000px; margin: 0 auto; padding: 26px 16px; display: flex; align-items: center; gap: 24px; }
+  .hook-in { max-width: 1000px; margin: 0 auto; padding: 26px 16px; display: flex; align-items: center; gap: 32px; }
   @media (min-width: 1040px) { .hook-in { padding: 28px 0; } }
-  .hook-eyebrow { flex: 0 0 auto; padding: 6px 10px; font-size: 10.5px; font-weight: 700; letter-spacing: 0.18em; color: #DCE6F0; border: 1px solid rgba(220,230,240,.32); border-radius: 2px; white-space: nowrap; }
+  .hook-main { flex: 1 1 auto; min-width: 0; display: flex; align-items: flex-start; gap: 22px; }
+  .hook-eyebrow { flex: 0 0 auto; margin-top: 5px; padding: 6px 10px; font-size: 10.5px; font-weight: 700; letter-spacing: 0.18em; color: #DCE6F0; border: 1px solid rgba(220,230,240,.32); border-radius: 2px; white-space: nowrap; }
   .hook-title { font-size: 22px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.3; color: #FFFFFF; word-break: keep-all; }
   .hook-title span { color: #A9C0DA; }
   .hook-sub { margin-top: 6px; font-size: 13px; font-weight: 500; line-height: 1.65; letter-spacing: -0.012em; color: rgba(255,255,255,.74); word-break: keep-all; }
+  .hook-cut { flex: 0 0 360px; padding-left: 24px; border-left: 1px solid rgba(220,230,240,.22); }
+  .hook-cut-main { font-size: 14px; font-weight: 700; line-height: 1.55; letter-spacing: -0.015em; color: #FFFFFF; word-break: keep-all; }
+  .hook-cut-main span { color: #A9C0DA; }
+  .hook-cut-warn { margin-top: 6px; font-size: 12.5px; font-weight: 500; line-height: 1.6; letter-spacing: -0.01em; color: #9FB6D1; word-break: keep-all; }
+  .hook-free { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 3px; margin-top: 14px; padding: 11px 16px 11px; color: #0F1B2D; background: #FFFFFF; border: 1px solid #FFFFFF; border-radius: 4px; box-shadow: 0 10px 24px rgba(0,0,0,.24); transition: background .2s, border-color .2s; }
+  .hook-free b { display: block; font-size: 14px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35; color: #0F1B2D; }
+  .hook-free b i { font-style: normal; margin-left: 3px; }
+  .hook-free span { display: block; font-size: 12px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.5; color: #1E4068; }
+  .hook-free:hover { background: #DCE6F0; border-color: #DCE6F0; }
 
   /* Psychology conversion: 3-way self split cards */
   .split-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
@@ -382,6 +392,45 @@
   .faq-a { position: relative; margin-top: 10px; padding-left: 31px; font-size: 13.5px; line-height: 1.75; color: #4B5B6F; letter-spacing: -0.012em; word-break: keep-all; }
   .faq-a::before { content: 'A'; position: absolute; left: 0; top: 0; display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; font-size: 11px; font-weight: 800; color: var(--steel); background: #EDF3F9; border-radius: 50%; }
 
+  /* Psychology conversion: pre-consult quick pre-check filter (client-side only) */
+  .pc-wrap { background: #fff; border: 1px solid var(--line); border-top: 2px solid #0F1B2D; padding: 28px 30px 26px; }
+  .pc-form { display: grid; gap: 22px; }
+  .pc-step { border: none; min-width: 0; }
+  .pc-q { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 800; color: var(--deep); letter-spacing: -0.02em; line-height: 1.4; margin-bottom: 12px; }
+  .pc-no { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; font-size: 11px; font-weight: 800; letter-spacing: 0.04em; color: #fff; background: #0F1B2D; border-radius: 50%; }
+  .pc-opts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+  [data-step="docs"] .pc-opts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .pc-opt { position: relative; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .pc-opt input { position: absolute; left: 0; top: 0; width: 1px; height: 1px; opacity: 0; margin: 0; }
+  .pc-opt span { display: inline-flex; align-items: center; justify-content: center; width: 100%; min-height: 42px; padding: 9px 12px; text-align: center; font-size: 13.5px; font-weight: 600; letter-spacing: -0.01em; color: #3B4A5E; background: var(--offwhite); border: 1px solid var(--line); border-radius: 3px; transition: background .15s, border-color .15s, color .15s, box-shadow .15s; }
+  .pc-opt:hover span { border-color: var(--steel); color: var(--steel); }
+  .pc-opt input:checked + span { color: #FFFFFF; background: #1E4068; border-color: #1E4068; box-shadow: 0 6px 14px rgba(30,64,104,.18); }
+  .pc-opt input:checked + span::before { content: '\2713'; margin-right: 6px; font-size: 11px; font-weight: 700; }
+  .pc-opt input:focus-visible + span { outline: 2px solid #0F1B2D; outline-offset: 2px; }
+  .pc-step.missing .pc-q::after { content: '선택 필요'; margin-left: 4px; padding: 2px 6px; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--steel); background: #EDF3F9; border-radius: 2px; }
+  .pc-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; padding-top: 4px; }
+  .pc-submit { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 13px 24px; font-family: inherit; font-size: 14px; font-weight: 700; letter-spacing: -0.01em; color: #FFFFFF; background: #0F1B2D; border: 1px solid #0F1B2D; border-radius: 4px; cursor: pointer; box-shadow: 0 8px 20px rgba(15,27,45,.16); transition: background .2s, border-color .2s; }
+  .pc-submit:hover { background: #1E4068; border-color: #1E4068; }
+  .pc-alert { display: none; font-size: 12.5px; font-weight: 600; color: var(--steel); }
+  .pc-alert.show { display: block; }
+  .pc-result { margin-top: 22px; background: #0F1B2D; border: 1px solid #0F1B2D; border-radius: 2px; color: #FFFFFF; padding: 24px 26px 22px; }
+  .pc-result[hidden] { display: none; }
+  .pc-r-kicker { font-size: 10.5px; font-weight: 700; letter-spacing: 0.2em; color: #A9C0DA; }
+  .pc-summary { margin-top: 8px; font-size: 18px; font-weight: 800; line-height: 1.5; letter-spacing: -0.02em; color: #FFFFFF; word-break: keep-all; }
+  .pc-body { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 28px; margin-top: 18px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.14); }
+  .pc-route { flex: 1 1 320px; min-width: 0; }
+  .pc-route-label { font-size: 10px; font-weight: 700; letter-spacing: 0.18em; color: #A9C0DA; }
+  .pc-route-title { margin-top: 5px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35; color: #FFFFFF; }
+  .pc-route-desc { margin-top: 6px; font-size: 12.5px; line-height: 1.7; color: rgba(255,255,255,.76); word-break: keep-all; }
+  .pc-cta { display: flex; flex-wrap: wrap; gap: 8px; flex: 0 0 auto; }
+  .pc-go { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 13px 20px; font-size: 13.5px; font-weight: 700; line-height: 1.4; letter-spacing: -0.01em; color: #0F1B2D; background: #FFFFFF; border: 1px solid #FFFFFF; border-radius: 4px; word-break: keep-all; transition: background .2s, border-color .2s; }
+  .pc-go:hover { background: #DCE6F0; border-color: #DCE6F0; }
+  .pc-copy { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 13px 16px; font-family: inherit; font-size: 13px; font-weight: 700; color: #FFFFFF; background: transparent; border: 1px solid rgba(255,255,255,.42); border-radius: 4px; cursor: pointer; transition: background .2s, border-color .2s; }
+  .pc-copy:hover { background: rgba(255,255,255,.08); border-color: #FFFFFF; }
+  .pc-alt { margin-top: 14px; font-size: 12.5px; line-height: 1.6; color: rgba(255,255,255,.66); word-break: keep-all; }
+  .pc-alt a { color: #DCE6F0; border-bottom: 1px solid rgba(220,230,240,.42); padding-bottom: 1px; }
+  .pc-alt a:hover { color: #FFFFFF; border-color: #FFFFFF; }
+
   /* Responsive */
   @media (min-width: 1400px) { .quick { display: block; } }
   @media (max-width: 900px) {
@@ -391,11 +440,35 @@
     .faq-grid { grid-template-columns: 1fr; }
     .principle { grid-template-columns: 34px 1fr; gap: 2px 10px; }
     .p-desc { grid-column: 2; }
+    .hook-in { flex-direction: column; align-items: flex-start; gap: 14px; }
+    .hook-cut { flex: none; width: 100%; padding-left: 0; padding-top: 12px; border-left: none; border-top: 1px solid rgba(220,230,240,.22); }
+    .pc-body { flex-direction: column; align-items: stretch; }
+    .pc-route { flex: none; }
+    .pc-opts, [data-step="docs"] .pc-opts { display: flex; flex-wrap: wrap; gap: 6px; }
+    .pc-opt span { width: auto; }
   }
   @media (max-width: 760px) {
-    .hook-in { flex-direction: column; align-items: flex-start; gap: 10px; padding: 20px 16px 22px; }
+    .hook-in { gap: 12px; padding: 20px 16px 22px; }
+    .hook-main { flex-direction: column; align-items: flex-start; gap: 10px; }
+    .hook-eyebrow { margin-top: 0; }
     .hook-title { font-size: 19px; }
     .hook-sub { font-size: 12.5px; }
+    .hook-cut-main { font-size: 13px; }
+    .hook-cut-warn { font-size: 12px; }
+    .hook-free { margin-top: 12px; padding: 10px 13px; width: 100%; }
+    .hook-free b { font-size: 13.5px; }
+    .hook-free span { font-size: 11.5px; }
+    .pc-wrap { padding: 20px 16px 18px; }
+    .pc-form { gap: 18px; }
+    .pc-q { font-size: 14.5px; margin-bottom: 10px; }
+    .pc-opts { gap: 6px; }
+    .pc-opt span { min-height: 40px; padding: 8px 13px; font-size: 13px; }
+    .pc-submit { width: 100%; }
+    .pc-result { padding: 20px 18px 18px; }
+    .pc-summary { font-size: 15.5px; }
+    .pc-route-title { font-size: 18px; }
+    .pc-cta { flex-direction: column; }
+    .pc-go, .pc-copy { width: 100%; text-align: center; }
     .split-card { padding: 20px 18px 18px; }
     .split-name { font-size: 17px; }
     .principles { padding: 18px 16px 4px; }
@@ -568,13 +641,20 @@
       </div>
     </section>
 
-    <!-- Reverse hook band (이상한마케팅: 역발상 훅) -->
+    <!-- Reverse hook band (역발상 훅 + 입구 컷 + 사진 5장까지 무료 판정 배지) -->
     <section class="hook-band" aria-label="먼저 기준부터 확인하세요">
       <div class="hook-in">
-        <p class="hook-eyebrow">WAIT · 잠깐</p>
-        <div class="hook-copy">
-          <h2 class="hook-title">처음 오셨나요? <span>아직 결제하지 마세요.</span></h2>
-          <p class="hook-sub">내 집 균열·누수가 진짜 하자인지, 견적이 적정한지 3분이면 기준이 보입니다.</p>
+        <div class="hook-main">
+          <p class="hook-eyebrow">WAIT · 잠깐</p>
+          <div class="hook-copy">
+            <h2 class="hook-title">처음 오셨나요? <span>아직 결제하지 마세요.</span></h2>
+            <p class="hook-sub">내 집 균열·누수가 진짜 하자인지, 견적이 적정한지 3분이면 기준이 보입니다.</p>
+            <a class="hook-free" href="https://open.kakao.com/o/sQMpe72i" target="_blank" rel="noopener"><b>하자 사진 5장까지 무료 판정 <i aria-hidden="true">→</i></b><span>현장 사진 5장만 올리시면 무료로 1차 판정해 드려요</span></a>
+          </div>
+        </div>
+        <div class="hook-cut">
+          <p class="hook-cut-main">성급하게 문의하실 필요 없습니다. <span>적어도 3분은 둘러보세요.</span></p>
+          <p class="hook-cut-warn">죄송하지만, 근거 없는 하자 주장은 회신되지 않을 수 있습니다.</p>
         </div>
       </div>
     </section>
@@ -637,7 +717,7 @@
         <article class="split-card">
           <h3 class="split-name"><span class="split-badge" aria-hidden="true">①</span>입주·사전점검</h3>
           <p class="split-q">“시공사에서 정상이라는데 맞을까요?”</p>
-          <a class="split-btn split-btn-kakao" href="https://open.kakao.com/o/sQMpe72i" target="_blank" rel="noopener">오픈카톡 5장 무료 판정 <span aria-hidden="true">→</span></a>
+          <a class="split-btn split-btn-kakao" href="https://open.kakao.com/o/sQMpe72i" target="_blank" rel="noopener">오픈카톡 5장까지 무료 판정 <span aria-hidden="true">→</span></a>
         </article>
         <article class="split-card">
           <h3 class="split-name"><span class="split-badge" aria-hidden="true">②</span>옥상방수·인테리어 견적</h3>
@@ -649,6 +729,69 @@
           <p class="split-q">“사진·증거를 어떻게 남겨야 할까요?”</p>
           <a class="split-btn split-btn-blog" href="https://blog.naver.com/gna_leejk" target="_blank" rel="noopener">네이버 블로그 기준 보기 <span aria-hidden="true">↗</span></a>
         </article>
+      </div>
+    </section>
+
+    <!-- Pre-consult quick pre-check filter (클라이언트 전용 · 외부 서버 전송 없음) -->
+    <section class="section" id="precheck" aria-label="상담 전 빠른 사전 점검">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <p class="kicker">PRE-CHECK · 상담 전 사전 점검</p>
+            <h2>상담 전 빠른 사전 점검</h2>
+          </div>
+          <p class="sec-lead">세 가지만 고르시면 오픈카톡 무료 판정과 크몽 정식 검토 중 어디로 가실지 바로 안내해 드립니다. 하자 사진 5장까지는 무료로 1차 판정해 드리며, 고르신 내용은 외부로 전송되지 않습니다.</p>
+        </div>
+        <div class="pc-wrap">
+          <form class="pc-form" id="pcForm" novalidate>
+            <fieldset class="pc-step" data-step="src">
+              <legend class="pc-q"><span class="pc-no">01</span>어디서 알게 되셨나요?</legend>
+              <div class="pc-opts">
+                <label class="pc-opt"><input type="radio" name="src" value="유튜브 쇼츠"><span>유튜브 쇼츠</span></label>
+                <label class="pc-opt"><input type="radio" name="src" value="네이버 블로그"><span>네이버 블로그</span></label>
+                <label class="pc-opt"><input type="radio" name="src" value="검색"><span>검색</span></label>
+                <label class="pc-opt"><input type="radio" name="src" value="지인·기타"><span>지인·기타</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="pc-step" data-step="type">
+              <legend class="pc-q"><span class="pc-no">02</span>어떤 유형인가요?</legend>
+              <div class="pc-opts">
+                <label class="pc-opt"><input type="radio" name="type" value="하자진단"><span>하자진단</span></label>
+                <label class="pc-opt"><input type="radio" name="type" value="입주·사전점검"><span>입주·사전점검</span></label>
+                <label class="pc-opt"><input type="radio" name="type" value="옥상방수·인테리어 견적"><span>옥상방수·인테리어 견적</span></label>
+                <label class="pc-opt"><input type="radio" name="type" value="분쟁·감정 검토"><span>분쟁·감정 검토</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="pc-step" data-step="docs">
+              <legend class="pc-q"><span class="pc-no">03</span>현재 자료가 있나요?</legend>
+              <div class="pc-opts">
+                <label class="pc-opt"><input type="radio" name="docs" value="현장 사진 있음"><span>현장 사진 있음</span></label>
+                <label class="pc-opt"><input type="radio" name="docs" value="견적서·도면 있음"><span>견적서·도면 있음</span></label>
+                <label class="pc-opt"><input type="radio" name="docs" value="아직 없음"><span>아직 없음</span></label>
+              </div>
+            </fieldset>
+            <div class="pc-actions">
+              <button type="submit" class="pc-submit" id="pcSubmit">사전 점검 결과 보기 <span aria-hidden="true">→</span></button>
+              <p class="pc-alert" id="pcAlert" role="status">세 항목을 모두 선택해 주세요.</p>
+            </div>
+          </form>
+          <div class="pc-result" id="pcResult" hidden aria-live="polite">
+            <p class="pc-r-kicker">PRE-CHECK RESULT · 자동 요약</p>
+            <p class="pc-summary" id="pcSummary"></p>
+            <div class="pc-body">
+              <div class="pc-route">
+                <p class="pc-route-label">추천 경로</p>
+                <p class="pc-route-title" id="pcRouteTitle"></p>
+                <p class="pc-route-desc" id="pcRouteDesc"></p>
+              </div>
+              <div class="pc-cta">
+                <a class="pc-go" id="pcGo" href="https://open.kakao.com/o/sQMpe72i" target="_blank" rel="noopener"></a>
+                <button type="button" class="pc-copy" id="pcCopy">요약 복사</button>
+              </div>
+            </div>
+            <p class="pc-alt" id="pcAlt"></p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -1081,6 +1224,120 @@ document.getElementById('serviceGrid').innerHTML = SERVICES.map(function(s){
   }
   setActive(0, false);
   if(!reduce) requestAnimationFrame(frame);
+})();
+
+/* 상담 전 빠른 사전 점검 (클라이언트 전용 · 외부 전송 없음) */
+(function(){
+  var form = document.getElementById('pcForm');
+  if(!form) return;
+  var result = document.getElementById('pcResult');
+  var alertEl = document.getElementById('pcAlert');
+  var summaryEl = document.getElementById('pcSummary');
+  var routeTitle = document.getElementById('pcRouteTitle');
+  var routeDesc = document.getElementById('pcRouteDesc');
+  var goEl = document.getElementById('pcGo');
+  var altEl = document.getElementById('pcAlt');
+  var copyBtn = document.getElementById('pcCopy');
+  var KAKAO = 'https://open.kakao.com/o/sQMpe72i';
+  var KMONG = 'https://kmong.com/gig/1017095';
+  var current = null;
+  var steps = Array.prototype.slice.call(form.querySelectorAll('.pc-step'));
+  function val(name){
+    var c = form.querySelector('input[name="'+name+'"]:checked');
+    return c ? c.value : '';
+  }
+  function answer(src, type, docs){
+    var tags = src + ' · ' + type + ' · ' + docs;
+    var heavy = (type === '옥상방수·인테리어 견적') || (type === '분쟁·감정 검토') || (docs === '견적서·도면 있음');
+    if(heavy){
+      var desc;
+      if(docs === '견적서·도면 있음') desc = '견적서·도면을 보내 주시면 빠진 공정과 추가금 위험 항목까지 비교 검토해 드립니다.';
+      else if(type === '분쟁·감정 검토') desc = '사진·도면·계약 자료를 기준으로 분쟁·감정 대비 검토 의견을 문서로 정리해 드립니다.';
+      else desc = '옥상방수·인테리어 견적서를 같은 조건으로 비교해 적정한지 검토해 드립니다.';
+      return {
+        summary: tags + ' → 크몽 안전결제 정식 검토 (39,000원~)',
+        copy: '[하자기준연구소 상담 전 사전 점검] ' + src + ' / ' + type + ' / ' + docs + ' → 크몽 안전결제 정식 검토 (39,000원~)',
+        title: '크몽 안전결제 · 정식 검토 (39,000원~)',
+        desc: desc,
+        goText: '크몽 비교견적 요청 (39,000원~) ↗',
+        goHref: KMONG,
+        alt: '가벼운 1차 의견만 필요하시면 오픈카톡에서 하자 사진 5장까지 무료 판정 →',
+        altHref: KAKAO
+      };
+    }
+    return {
+      summary: tags + ' → 하자 사진 5장까지 무료 판정 (오픈카톡)',
+      copy: '[하자기준연구소 상담 전 사전 점검] ' + src + ' / ' + type + ' / ' + docs + ' → 오픈카톡 하자 사진 5장까지 무료 판정',
+      title: '오픈카톡 · 하자 사진 5장까지 무료 판정',
+      desc: (docs === '아직 없음'
+        ? '사진이 아직 없어도 원경·근경·기준물(자/동전)만 찍어 올리시면 1차 방향을 잡아 드립니다. 사진 5장까지 무료입니다.'
+        : '현장 사진 원경·근경·기준물(자/동전)을 오픈카톡방에 올리시면 영업 전화 없이 1차 판정해 드립니다. 사진 5장까지 무료입니다.'),
+      goText: '오픈카톡에서 5장까지 무료 판정 →',
+      goHref: KAKAO,
+      alt: '견적서·도면 검토나 정식 의견이 필요하시면 크몽 안전결제 정식 검토 (39,000원~) ↗',
+      altHref: KMONG
+    };
+  }
+  function render(){
+    var a = answer(val('src'), val('type'), val('docs'));
+    if(!a) return;
+    current = a;
+    summaryEl.textContent = a.summary;
+    routeTitle.textContent = a.title;
+    routeDesc.textContent = a.desc;
+    goEl.setAttribute('href', a.goHref);
+    goEl.textContent = a.goText;
+    altEl.textContent = '';
+    var link = document.createElement('a');
+    link.href = a.altHref;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.textContent = a.alt;
+    altEl.appendChild(link);
+    result.hidden = false;
+  }
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var firstMissing = null;
+    steps.forEach(function(fs){
+      var missing = !val(fs.getAttribute('data-step'));
+      fs.classList.toggle('missing', missing);
+      if(missing && !firstMissing) firstMissing = fs;
+    });
+    if(firstMissing){
+      alertEl.classList.add('show');
+      result.hidden = true;
+      var input = firstMissing.querySelector('input');
+      if(input) input.focus();
+      return;
+    }
+    alertEl.classList.remove('show');
+    render();
+  });
+  form.addEventListener('change', function(ev){
+    if(!ev.target || !ev.target.name) return;
+    if(ev.target.closest){ var fs = ev.target.closest('.pc-step'); if(fs) fs.classList.remove('missing'); }
+    if(steps.every(function(s){ return !s.classList.contains('missing'); })) alertEl.classList.remove('show');
+    if(!result.hidden) render();
+  });
+  copyBtn.addEventListener('click', function(){
+    if(!current) return;
+    var text = current.copy;
+    function done(){
+      copyBtn.textContent = '복사됨 ✓';
+      setTimeout(function(){ copyBtn.textContent = '요약 복사'; }, 1800);
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.left = '-9999px';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else { fallback(); }
+  });
 })();
 </script>
 </body>
