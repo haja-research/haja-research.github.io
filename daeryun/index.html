@@ -93,8 +93,8 @@
   .hero3d-eyebrow::before { content: ''; width: 16px; height: 1.5px; background: #1E4068; flex: 0 0 auto; }
   .hero3d-title { margin-top: 12px; font-size: 42px; font-weight: 800; line-height: 1.08; letter-spacing: -0.04em; color: #0F1B2D; }
   .hero3d-sub { margin-top: 14px; max-width: 460px; font-size: 13.5px; font-weight: 500; line-height: 1.65; letter-spacing: -0.012em; color: #334155; word-break: keep-all; }
-  .hero3d-cta { display: inline-flex; align-items: center; gap: 9px; margin-top: 20px; padding: 12px 19px; font-size: 13.5px; font-weight: 700; letter-spacing: -0.01em; color: #FFFFFF; background: #0F1B2D; border: 1px solid #0F1B2D; border-radius: 4px; box-shadow: 0 8px 20px rgba(15,27,45,.18); transition: background .2s, border-color .2s, box-shadow .2s; }
-  .hero3d-cta span { transition: transform .2s; }
+  .hero3d-cta { display: inline-flex; align-items: center; gap: 9px; max-width: 100%; margin-top: 20px; padding: 12px 19px; font-size: 13.5px; font-weight: 700; line-height: 1.4; letter-spacing: -0.01em; word-break: keep-all; color: #FFFFFF; background: #0F1B2D; border: 1px solid #0F1B2D; border-radius: 4px; box-shadow: 0 8px 20px rgba(15,27,45,.18); transition: background .2s, border-color .2s, box-shadow .2s; }
+  .hero3d-cta span { flex: 0 0 auto; transition: transform .2s; }
   .hero3d-cta:hover, .hero3d-cta:focus-visible { background: #1E4068; border-color: #1E4068; box-shadow: 0 10px 24px rgba(30,64,104,.26); }
   .hero3d-cta:hover span { transform: translateX(4px); }
 
@@ -235,7 +235,7 @@
   .svc-out b { color: var(--deep); margin-right: 6px; }
   .svc-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 18px; }
 
-  .btn-steel { display: inline-flex; align-items: center; gap: 8px; background: var(--steel); color: #fff; font-size: 13.5px; font-weight: 700; padding: 11px 18px; border: 1px solid var(--steel); letter-spacing: -0.01em; }
+  .btn-steel { display: inline-flex; align-items: center; gap: 8px; max-width: 100%; background: var(--steel); color: #fff; font-size: 13.5px; font-weight: 700; line-height: 1.45; word-break: keep-all; padding: 11px 18px; border: 1px solid var(--steel); letter-spacing: -0.01em; }
   .btn-steel:hover { background: var(--deep); }
   .btn-line-s { display: inline-flex; align-items: center; gap: 6px; background: #fff; color: var(--deep); font-size: 13px; font-weight: 700; padding: 10px 15px; border: 1px solid var(--line); }
   .btn-line-s:hover { border-color: var(--steel); color: var(--steel); }
@@ -330,6 +330,7 @@
   .bar-div { width: 1px; height: 15px; background: rgba(255,255,255,0.28); margin: 0 16px; flex: 0 0 auto; }
   .bar-link { font-size: 13.5px; font-weight: 500; color: rgba(255,255,255,0.93); letter-spacing: -0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .bar-link .arrow { margin-left: 6px; font-weight: 400; }
+  .bar-short { display: none; }
   .bar-right { display: flex; align-items: center; gap: 22px; flex: 0 0 auto; }
   .bar-right a { font-size: 12.5px; font-weight: 500; color: rgba(255,255,255,0.72); white-space: nowrap; }
   .bar-right a:hover { color: #fff; }
@@ -407,6 +408,10 @@
     .bar-link { font-size: 12.5px; }
     .bar-right { display: none; }
   }
+  @media (max-width: 860px) {
+    .bar-full { display: none; }
+    .bar-short { display: inline; }
+  }
 </style>
 </head>
 <body id="home">
@@ -476,7 +481,7 @@
           <p class="hero3d-eyebrow">건축사 · 법원감정인 · 대륜건축</p>
           <h1 class="hero3d-title">대륜건축</h1>
           <p class="hero3d-sub">하자진단·물리실사(TDD)·공사비감정·건축설계·리모델링 자문</p>
-          <a class="hero3d-cta" href="#photo">사진으로 판정받기 <span aria-hidden="true">→</span></a>
+          <a class="hero3d-cta" href="#photo">하자기준연구소 공식 오픈카톡방에 하자사진 올리고 판정받기 (5장까지 무료) <span aria-hidden="true">→</span></a>
         </div>
         <div class="hero3d-prompt">
           <p class="hp-kicker">건축물 진단 · 5가지 핵심 부위</p>
@@ -549,10 +554,10 @@
         <div class="consult">
           <div>
             <p class="kicker">PHOTO CHECK · 사진 판정</p>
-            <h2>오픈카톡방에 하자 사진 올리고, 판정받기</h2>
+            <h2>하자기준연구소 공식 오픈카톡방에 하자사진 올리고 판정받기 <span style="white-space:nowrap">(5장까지 무료)</span></h2>
             <p>전세·입주·인테리어·위반건축물·하자까지, 오픈카톡방에 하자 사진을 올려 주시면 영업 전화 없이 기준에 해당하는지 판정부터 알려드립니다.</p>
             <div class="consult-cta">
-              <a class="btn-steel" href="https://open.kakao.com/o/sQMpe72i" target="_blank" rel="noopener">오픈카톡방에 하자 사진 올리고, 판정받기 <span>→</span></a>
+              <a class="btn-steel" href="https://open.kakao.com/o/sQMpe72i" target="_blank" rel="noopener">하자기준연구소 공식 오픈카톡방에 하자사진 올리고 판정받기 (5장까지 무료) <span>→</span></a>
               <a class="btn-line-s" href="https://kmong.com/gig/1017095" target="_blank" rel="noopener">크몽 안전결제로 바로 의뢰 (39,000원~) <span>↗</span></a>
             </div>
           </div>
@@ -642,7 +647,7 @@
         </div>
         <div class="svc-grid" id="serviceGrid"></div>
         <div class="svc-cta">
-          <a class="btn-steel" href="#photo">오픈카톡방에 하자 사진 올리고, 판정받기 <span>→</span></a>
+          <a class="btn-steel" href="#photo">하자기준연구소 공식 오픈카톡방에 하자사진 올리고 판정받기 (5장까지 무료) <span>→</span></a>
           <a class="btn-line-s" href="https://kmong.com/gig/1017095" target="_blank" rel="noopener">크몽 사진·견적 검토 (39,000원~) ↗</a>
           <a class="btn-line-s" href="https://kmong.com/enterprise" target="_blank" rel="noopener">크몽 엔터프라이즈 ↗</a>
         </div>
@@ -786,7 +791,7 @@
       <div class="bar-left">
         <a class="bar-label" href="#photo">사진 판정</a>
         <span class="bar-div"></span>
-        <a class="bar-link" href="https://open.kakao.com/o/sQMpe72i" target="_blank" rel="noopener">오픈카톡방에 하자 사진 올리고, 판정받기<span class="arrow">→</span></a>
+        <a class="bar-link" href="https://open.kakao.com/o/sQMpe72i" target="_blank" rel="noopener"><span class="bar-full">하자기준연구소 공식 오픈카톡방에 하자사진 올리고 판정받기 (5장까지 무료)</span><span class="bar-short">오픈카톡 하자사진 판정 (5장 무료)</span><span class="arrow">→</span></a>
       </div>
       <div class="bar-right">
         <a href="https://kmong.com/enterprise" target="_blank" rel="noopener">크몽 엔터프라이즈</a>
