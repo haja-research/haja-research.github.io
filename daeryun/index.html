@@ -257,7 +257,7 @@
   .cred-item { background: #fff; border: 1px solid var(--line); padding: 18px 18px 16px; }
   .cred-item .kind { font-size: 10px; font-weight: 700; letter-spacing: 0.18em; color: #94A3B8; }
   .cred-item h3 { font-size: 15px; font-weight: 700; color: var(--deep); margin-top: 6px; letter-spacing: -0.02em; line-height: 1.4; word-break: keep-all; }
-  .cred-item p { font-size: 12px; color: var(--grey); margin-top: 4px; }
+  .cred-item p { font-size: 12px; color: var(--grey); margin-top: 4px; line-height: 1.65; word-break: keep-all; }
   .partner { margin-top: 14px; background: var(--offwhite); border: 1px solid var(--line); padding: 20px 22px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 18px; }
   .partner .kind { font-size: 10px; font-weight: 700; letter-spacing: 0.18em; color: var(--steel); }
   .partner b { font-size: 14.5px; color: var(--deep); }
@@ -272,6 +272,13 @@
   .link-card .ll { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 6px; }
   .link-card .ll a { font-size: 12px; font-weight: 700; color: var(--steel); border: 1px solid var(--steel); padding: 7px 11px; }
   .link-card .ll a:hover { background: var(--steel); color: #fff; }
+  .latest-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .latest-card { background: #fff; border: 1px solid var(--line); border-top: 2px solid var(--steel); padding: 24px 22px 20px; display: flex; flex-direction: column; gap: 8px; transition: border-color .15s; }
+  .latest-card:hover { border-color: var(--steel); }
+  .latest-kind { font-size: 10px; font-weight: 700; letter-spacing: 0.18em; color: #94A3B8; }
+  .latest-title { display: block; font-size: 16px; font-weight: 800; color: var(--deep); letter-spacing: -0.02em; line-height: 1.4; word-break: keep-all; }
+  .latest-desc { display: block; font-size: 12.5px; line-height: 1.75; color: var(--grey); flex: 1; word-break: keep-all; }
+  .latest-more { display: block; font-size: 12px; font-weight: 700; color: var(--steel); margin-top: 6px; }
 
   /* Photo consult */
   .consult { background: #fff; border: 1px solid var(--line); border-top: 2px solid var(--steel); padding: 34px 34px; display: grid; grid-template-columns: 1fr 190px; gap: 32px; align-items: center; }
@@ -510,6 +517,7 @@
     .sec-lead { flex: none; }
     .svc-grid { grid-template-columns: 1fr; }
     .link-grid { grid-template-columns: 1fr; }
+    .latest-grid { grid-template-columns: 1fr; }
     .cred { grid-template-columns: repeat(2, 1fr); }
     .steps { grid-template-columns: repeat(2, 1fr); }
     .step:nth-child(2) { border-right: none; }
@@ -961,7 +969,7 @@
         <div class="cred">
           <div class="cred-item"><div class="kind">자격</div><h3>건축사</h3><p>국토교통부 · 2021.07</p></div>
           <div class="cred-item"><div class="kind">자격</div><h3>건축기사</h3><p>국토교통부 · 2012.12</p></div>
-          <div class="cred-item"><div class="kind">선정</div><h3>2026년도 공사비등 감정인 선정</h3><p>법원 · 2026.01</p></div>
+          <div class="cred-item"><div class="kind">선정</div><h3>공사비등 감정인 선정 (5개 법원)</h3><p>2026년도 청주지방법원 · 2027년도 서울동부·서울북부·춘천·청주지방법원·대전고등법원</p></div>
         </div>
 
         <!-- 대륜건축 원칙 3줄 -->
@@ -1047,6 +1055,39 @@
               <a href="/#column">채널 전체 →</a>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Column and video -->
+    <section class="section" id="column">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <p class="kicker">COLUMN · 최신 칼럼·영상</p>
+            <h2>최신 칼럼과 영상</h2>
+          </div>
+          <p class="sec-lead">법원 감정과 하자·전세 기준을 최신 글과 영상으로 먼저 확인해 보세요.</p>
+        </div>
+        <div class="latest-grid" aria-label="최신 칼럼·영상">
+          <a class="latest-card" href="https://www.youtube.com/watch?v=ySQ3yrjuCmA" target="_blank" rel="noopener">
+            <span class="latest-kind">YOUTUBE · 2:55</span>
+            <strong class="latest-title">하자 보수비, 왜 견적마다 3배씩 다를까? (2:55)</strong>
+            <span class="latest-desc">같은 하자라도 보수비 견적이 세 배까지 벌어지는 이유와 분쟁 전에 꼭 확인할 4가지를 2분 55초 영상으로 정리했습니다.</span>
+            <span class="latest-more">영상 보기 →</span>
+          </a>
+          <a class="latest-card" href="https://haja-research.blogspot.com/2026/12/2027-5-6.html" target="_blank" rel="noopener">
+            <span class="latest-kind">BLOG · 2027 감정인</span>
+            <strong class="latest-title">2027년 공사비등 감정인 선정 5개 법원 | 하는 일 6가지와 선정 절차</strong>
+            <span class="latest-desc">서울동부·서울북부·춘천·청주지방법원·대전고등법원 5개 법원 선정 결과와 법원감정인이 하는 일 6가지, 선정 절차를 정리했습니다.</span>
+            <span class="latest-more">글 읽기 →</span>
+          </a>
+          <a class="latest-card" href="https://haja-research.blogspot.com/2026/12/7_0793962941.html" target="_blank" rel="noopener">
+            <span class="latest-kind">BLOG · 전세 인테리어</span>
+            <strong class="latest-title">전셋집 셀프인테리어 체크리스트 7가지 | 임대인 동의·원상복구 분쟁 방지</strong>
+            <span class="latest-desc">임대인 동의를 문자·카톡으로 남기고 입주 첫날 상태를 사진·영상으로 기록하는 등 전셋집 셀프인테리어 전에 확인할 7가지를 정리했습니다.</span>
+            <span class="latest-more">글 읽기 →</span>
+          </a>
         </div>
       </div>
     </section>
